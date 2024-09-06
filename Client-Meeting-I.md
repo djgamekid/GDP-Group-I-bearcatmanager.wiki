@@ -15,4 +15,5 @@ Work with the Client to discuss the project requirements of the event management
 ***Action Items:***
 
 ***Next Meeting***
-Wednesday September 11, 2024
+
+**Wednesday, September 11, 2024**
