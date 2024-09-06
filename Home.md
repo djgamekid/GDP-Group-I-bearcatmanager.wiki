@@ -4,6 +4,8 @@ Welcome to the Bearcat Manager Wiki!
 
 **[Problem Statement](https://github.com/djgamekid/bearcatmanager/wiki/Problem-Statement)**
 
+**[Project Charter](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Project-Charter)**
+
 **[About the Developers](https://github.com/djgamekid/bearcatmanager/wiki/About-the-Developers)**
 
 **[Client Meeting I](https://github.com/djgamekid/bearcatmanager/wiki/Client-Meeting-I)**
