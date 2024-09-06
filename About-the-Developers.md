@@ -6,6 +6,12 @@ My Github Username: *djgamekid*
 
 Find my projects and repositories here: ***[Darren Ross](https://github.com/djgamekid)***
 
+Interest in Computer Science:
+* Web Applications
+* Backend Databases
+* Mobile Applications
+* IoT Devices
+* AI
 ---
 
 **Manikala**
