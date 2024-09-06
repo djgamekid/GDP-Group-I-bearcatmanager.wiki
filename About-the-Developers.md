@@ -24,7 +24,7 @@ Interests in computing:
 
 Sai Achyuth Konda
 
-Github username : *saiachyuth-pc*
+Github username : **saiachyuth-pc**
 
 link to Github page : [Sai Achyuth Konda] (https://github.com/saiachyuth-pc)
 
