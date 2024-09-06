@@ -22,13 +22,17 @@ Interests in computing:
 
 ---
 
-Sai
+Sai Achyuth Konda
 
-Github/GitLab/Bitbucket username
+Github username : *saiachyuth-pc*
 
-link to Github/gitlab/bitbucket page
+link to Github page : [Sai Achyuth Konda] (https://github.com/saiachyuth-pc)
 
-Listing of strengths and interests in computing 
+Listing of strengths and interests in computing:
+* Performance Testing Tools (Load Runner, Akamai, Dynatrace, Jenkins, Soap UI, Pinpoint)
+* Database Management System( SQL), Object Oriented Programming Language using Java.
+* Developing web applications using HTML, CSS, Javascript.
+* Java, Python, AI.
 
 ---
 
