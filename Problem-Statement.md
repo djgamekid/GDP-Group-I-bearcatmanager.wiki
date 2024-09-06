@@ -7,3 +7,4 @@ When attempting to create an event, organizers have hassles going between multip
 **Attendees**
 
 Students are also not able to see events and have trouble purchasing tickets while checking in with their IDs. Non-students aren't able to get the same reminders that students receive which creates a disparity.
+
