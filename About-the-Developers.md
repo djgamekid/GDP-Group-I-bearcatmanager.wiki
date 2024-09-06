@@ -32,7 +32,7 @@ Interests in computing:
 
 Github username : **saiachyuth-pc**
 
-link to Github page : ***[Sai Achyuth Konda] (https://github.com/saiachyuth-pc)***
+link to Github page : ***[Sai Achyuth Konda](https://github.com/saiachyuth-pc)***
 
 Listing of strengths and interests in computing:
 * Performance Testing Tools (Load Runner, Akamai, Dynatrace, Jenkins, Soap UI, Pinpoint)
