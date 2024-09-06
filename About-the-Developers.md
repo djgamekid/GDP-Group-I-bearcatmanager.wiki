@@ -2,7 +2,7 @@
 
 **Darren Ross**
 
-My Github Username: *djgamekid*
+My Github Username: **djgamekid**
 
 Find my projects and repositories here: ***[Darren Ross](https://github.com/djgamekid)***
 
@@ -44,7 +44,7 @@ Listing of strengths and interests in computing:
 
 **Anthony Jack**
 
-My Github Username: *DopeAnt25*
+My Github Username: **DopeAnt25**
 
 Find my projects and repositories here: ***[Anthony Jack](https://github.com/DopeAnt25)***
 
