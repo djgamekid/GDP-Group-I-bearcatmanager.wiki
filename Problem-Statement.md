@@ -1,4 +1,4 @@
-Currently Northwest has flaws and inefficiencies when creating and attending events on campus.  The current system has both user and admin issues regarding ticket viewing, purchasing, and attendance verification.  Here's a more detailed explanation of each end user.
+Currently, Northwest has flaws and inefficiencies when creating and attending events on campus.  The current system has both user and admin issues regarding ticket viewing, purchasing, and attendance verification.  Here's a more detailed explanation of each end user.
 
 **Organizers**
 
