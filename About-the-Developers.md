@@ -1,14 +1,18 @@
-Developers:
+##Our Developers:
 
-Darren Ross
+**Darren Ross**
 
-Manikala
+**Manikala**
 
-Github/GitLab/Bitbucket username : cmanikala
+Github Username: cmanikala
 
-link to Github/gitlab/bitbucket page : https://github.com/cmanikala
+Follow me here: [Manikala](https://github.com/cmanikala)
 
-Listing of strengths and interests in computing : Databases (SQL MongoDB), Object oriented programing language, Developing web applications using JavaScript, html and CSS. Mobile application (IOS), Data structures, AI and web technologies.
+Interests in computing: 
+* Databases (SQL MongoDB); Object-oriented programming languages
+* Developing web applications using JavaScript; HTML & CSS
+* Mobile application (IOS); Data structures
+* AI & Web technologies
 
 
 Sai
