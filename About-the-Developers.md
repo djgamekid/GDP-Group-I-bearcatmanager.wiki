@@ -32,9 +32,14 @@ Listing of strengths and interests in computing
 
 ---
 
-Anthony
-Github/GitLab/Bitbucket username
+**Anthony Jack**
 
-link to Github/gitlab/bitbucket page
+My Github Username: *DopeAnt25*
 
-Listing of strengths and interests in computing 
+Find my projects and repositories here: ***[Anthony Jack](https://github.com/DopeAnt25)***
+
+Interest in Computing:
+- Front-end development
+- Mobile development (iOS & Android) 
+- Game development / c++
+- Theory and Imp.
