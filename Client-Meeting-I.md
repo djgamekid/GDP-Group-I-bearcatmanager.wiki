@@ -2,7 +2,7 @@
 * Darren Ross
 * Anthony Jack
 * Manikala
-* Sai
+* Sai Achyuth Konda
 
 ***Meeting Agenda:***
  
