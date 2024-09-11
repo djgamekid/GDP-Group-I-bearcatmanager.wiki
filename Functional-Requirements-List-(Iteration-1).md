@@ -1,4 +1,4 @@
-Project Functional Requirements
+Project Functional Requirements: 
 Darren Ross, Anthony Jack, Manikala Chevitipalli, Sai Achyuth Konda
 
 
