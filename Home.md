@@ -9,3 +9,5 @@ Welcome to the Bearcat Manager Wiki!
 **[About the Developers](https://github.com/djgamekid/bearcatmanager/wiki/About-the-Developers)**
 
 **[Client Meeting I](https://github.com/djgamekid/bearcatmanager/wiki/Client-Meeting-I)**
+
+**[Functional Requirements List (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-1))**
