@@ -6,17 +6,15 @@
 
 ***Meeting Agenda:***
  
-Work with the Client to discuss the project requirements of the event management application. This was also to establish what exactly the client wanted and what our team was capable of producing.
+Provide updates on Wiki Pages in terms of clarity and formatting. This meeting also aimed to provide a progress report on Bearcat Event Manager.
 
 ***Questions Asked:***
-- Sai Achyuth Konda: What specific tools and frameworks are recommended or required for effective testing of our application?
-- Darren Ross: What is the process for creating a new wiki that is distinct from our existing one, and how should we approach its structure?
-- Darren Ross: Can you provide detailed guidance on how we should title and organize the different wiki pages for clarity and accessibility?
+- Anthony Jack: Are submission guidelines for each part of the client's requirements?
+- Darren Ross: Since the client wants a detailed format for our wiki pages, should we revise our current iteration?
 
 ***Answers Received:***
-- The required testing tools and frameworks will be listed and made available on the Canvas site. Ensure that you follow the provided guidelines for their use.
-- Each page should be linked in the base wiki page, with comments in each to indicate what was done
-- The titles of the wiki pages should be listed as the assignment title
+- The guidelines will be provided on the page
+- 
 
 ***Action Items:***
 - The proposed design for the application
