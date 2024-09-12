@@ -10,6 +10,6 @@ Welcome to the Bearcat Manager Wiki!
 
 **[Client Meeting I](https://github.com/djgamekid/bearcatmanager/wiki/Client-Meeting-I)**
 
-**[Client Meeting II](**[Client Meeting I](https://github.com/djgamekid/bearcatmanager/wiki/Client-Meeting-II)**
+**[Client Meeting II]([Client Meeting I](https://github.com/djgamekid/bearcatmanager/wiki/Client-Meeting-II)**
 
 **[Functional Requirements List (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-1))**
