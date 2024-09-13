@@ -14,13 +14,12 @@ Provide updates on Wiki Pages in terms of clarity and formatting. This meeting a
 
 ***Answers Received:***
 - The guidelines will be provided on the page
-- 
+- No there will be progress reports that will allow for more revised iterations.
 
 ***Action Items:***
-- The proposed design for the application
-- A detailed list of application requirements
-- A workflow diagram illustrating the user journey and interactions with the application
+- Revise our problem statement
+- Create a skeletal outline of the web application
 
 ***Next Meeting***
 
-Wednesday, September 11, 2024
+Wednesday, September 18, 2024
