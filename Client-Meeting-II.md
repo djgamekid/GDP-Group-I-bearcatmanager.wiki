@@ -13,12 +13,12 @@ Provide updates on Wiki Pages in terms of clarity and formatting. This meeting a
 - Darren Ross: Since the client wants a detailed format for our wiki pages, should we revise our current iteration?
 
 ***Answers Received:***
-- The guidelines will be provided on the page
+- The guidelines will be provided on the page.
 - No there will be progress reports that will allow for more revised iterations.
 
 ***Action Items:***
-- Revise our problem statement
-- Create a skeletal outline of the web application
+- Revise our problem statement.
+- Create a skeletal outline of the web application.
 
 ***Next Meeting***
 
