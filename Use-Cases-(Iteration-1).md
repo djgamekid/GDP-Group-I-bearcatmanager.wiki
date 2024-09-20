@@ -89,8 +89,33 @@ The User is logged into the system.
 
 The User clicks on an event they are interested in from the list of upcoming events.
 
+
 **Basic flow:**
 
-    1.
+    1. The system presents the User with a dashboard or list of upcoming events.
+    2. The User selects an event they are interested in by clicking on it.
+    3. The system displays the event details, including date, time, location, and description.
+    4. The User clicks the "Register" button for the event.
+    5. The system prompts the User to confirm their registration.
+    6. The User confirms their registration.
+    7. The system updates the event's attendee list with the User's information.
+    8. The system sends a confirmation notification to the User, containing the event details and a confirmation message.
+    9. The system returns the User to the dashboard or list of events, where they can see their registered events.
 
 **Extensions:**
+    2-3. 
+    a. Event Filtering 
+        1. The system allows the User to filter events by categories such as date, type, or location. 
+        2. The system displays the filtered list of events based on the User's selection.
+    5-6. 
+    a. Registration Confirmation Alert 
+        1. The system provides a pop-up alert to confirm the User's intent to register for the event. 
+        2. The User has the option to cancel or confirm the registration in the pop-up alert.
+    7-8. 
+    a. Notification Preferences 
+        1. The system checks the User's notification preferences (email, SMS, in-app notification) and sends the confirmation accordingly. 
+        2. The system logs the notification sent to the User for auditing purposes.
+    9-10.
+    a. View Registered Events 
+        1. The system provides a section or filter on the dashboard where Users can view the events they have registered for. 
+        2. The system allows the User to cancel their registration if they no longer wish to attend.
