@@ -49,6 +49,7 @@
         2. The system does not display the aforementioned button if time has passed the set time.
 
 4-5.
+
     a. Alert Confirming Input
         1. The system provides an alert pop-up ensuring the data entered is correct.
 
