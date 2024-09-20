@@ -103,19 +103,20 @@ The User clicks on an event they are interested in from the list of upcoming eve
     9. The system returns the User to the dashboard or list of events, where they can see their registered events.
 
 **Extensions:**
-    2-3. 
+
+2-3. 
     a. Event Filtering 
         1. The system allows the User to filter events by categories such as date, type, or location. 
         2. The system displays the filtered list of events based on the User's selection.
-    5-6. 
+5-6. 
     a. Registration Confirmation Alert 
         1. The system provides a pop-up alert to confirm the User's intent to register for the event. 
         2. The User has the option to cancel or confirm the registration in the pop-up alert.
-    7-8. 
+7-8. 
     a. Notification Preferences 
         1. The system checks the User's notification preferences (email, SMS, in-app notification) and sends the confirmation accordingly. 
         2. The system logs the notification sent to the User for auditing purposes.
-    9-10.
+9-10.
     a. View Registered Events 
         1. The system provides a section or filter on the dashboard where Users can view the events they have registered for. 
         2. The system allows the User to cancel their registration if they no longer wish to attend.
