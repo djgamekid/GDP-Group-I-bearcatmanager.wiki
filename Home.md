@@ -8,7 +8,7 @@ This is the official wiki for the **Bearcat Manager** project. This documentatio
 - **[Problem Statement](https://github.com/djgamekid/bearcatmanager/wiki/Problem-Statement)**
 - **[Project Charter](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Project-Charter)**
 - **[About the Developers](https://github.com/djgamekid/bearcatmanager/wiki/About-the-Developers)**
-- **[Client Meetings](#client-meetings)**
+- **Client Meetings**
   - **[Client Meeting I](https://github.com/djgamekid/bearcatmanager/wiki/Client-Meeting-I)**
   - **[Client Meeting II](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Client-Meeting-II)**
 - **[Functional Requirements List (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-1))**
