@@ -15,3 +15,5 @@ Welcome to the Bearcat Manager Wiki!
 **[Functional Requirements List (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-1))**
 
 **[Proposed Prototypes](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Proposed-Protoypes)**
+
+**[Use Cases (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Use-Cases-(Iteration-1))**
