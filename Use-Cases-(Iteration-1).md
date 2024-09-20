@@ -37,6 +37,10 @@
     4. The Admin inputs the necessary information and clicks a save which will send the information to be stored and viewed.
     5. The system returns the Admin to the dashboard with the viewable card that presents the information in a styled manner.
 
+**Use Case Diagram:**
+  
+  [Use Case 1 Diagram](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/blob/main/Sketches/UseCase1.vpp)
+
 **Extensions:**
 
 1–2.
