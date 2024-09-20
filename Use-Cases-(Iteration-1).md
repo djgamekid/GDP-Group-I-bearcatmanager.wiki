@@ -120,3 +120,5 @@ The User clicks on an event they are interested in from the list of upcoming eve
     a. View Registered Events 
         1. The system provides a section or filter on the dashboard where Users can view the events they have registered for. 
         2. The system allows the User to cancel their registration if they no longer wish to attend.
+
+---
