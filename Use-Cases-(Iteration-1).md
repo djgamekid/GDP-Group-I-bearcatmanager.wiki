@@ -54,3 +54,34 @@
 
     b. Event Notification of Success
         1. The system sends a notification to the Admin of a successful creation.
+---
+
+## Use Case 2: A User (Student or Staff) Registers for an Event
+
+**Primary Actor:** User
+
+**Scope:** 
+
+**Brief:** 
+
+
+**Stakeholders:** 
+
+**Postconditions**
+
+    > Minimal Guarantees:
+         * 
+
+    > Success Guarantees:
+         * 
+
+
+**Preconditions**
+
+**Triggers:**
+
+**Basic flow:**
+
+    1.
+
+**Extensions:**
