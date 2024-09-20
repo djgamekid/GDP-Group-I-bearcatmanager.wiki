@@ -58,27 +58,31 @@
 
 ## Use Case 2: A User (Student or Staff) Registers for an Event
 
-**Primary Actor:** User
+**Primary Actor:** User (Student or Staff)
 
-**Scope:** 
+**Scope:** Event Registration
 
-**Brief:** 
+**Brief:** A User views a list of upcoming events, selects an event they are interested in, and completes the registration process. The system then updates the event's attendee list and sends a confirmation notification to the User.
 
 
-**Stakeholders:** 
+**Stakeholders:** Users (Students and Staff), Admin, University Administration
 
 **Postconditions**
 
     > Minimal Guarantees:
-         * 
-
+         * The system will update the list of attendees for the event.
+         * The User will receive a confirmation notification of their registration.
     > Success Guarantees:
-         * 
-
+         * The User successfully registers for the event.
+         * The User receives all necessary information about the event (e.g., date, time, location) in the confirmation notification.
 
 **Preconditions**
+The system displays a list of upcoming events available for registration.
+The User is logged into the system.
 
 **Triggers:**
+
+The User clicks on an event they are interested in from the list of upcoming events.
 
 **Basic flow:**
 
