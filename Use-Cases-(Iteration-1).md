@@ -82,12 +82,13 @@
          * The User receives all necessary information about the event (e.g., date, time, location) in the confirmation notification.
 
 **Preconditions**
-The system displays a list of upcoming events available for registration.
-The User is logged into the system.
+
+    * The system displays a list of upcoming events available for registration.
+    * The User is logged into the system.
 
 **Triggers:**
 
-The User clicks on an event they are interested in from the list of upcoming events.
+    The User clicks on an event they are interested in from the list of upcoming events.
 
 
 **Basic flow:**
