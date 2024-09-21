@@ -2,6 +2,11 @@
 
 ## Use Case 1: Creating Events for Students & Staff
 
+**Use Case Diagram:**
+  
+  [Use Case 1 Diagram](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/blob/main/Sketches/UseCase1.vpp)
+
+
 **Primary Actor:** Admin *(Administrative Director)*
 
 **Scope:** Admin
@@ -37,9 +42,6 @@
     4. The Admin inputs the necessary information and clicks a save which will send the information to be stored and viewed.
     5. The system returns the Admin to the dashboard with the viewable card that presents the information in a styled manner.
 
-**Use Case Diagram:**
-  
-  [Use Case 1 Diagram](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/blob/main/Sketches/UseCase1.vpp)
 
 **Extensions:**
 
@@ -62,6 +64,10 @@
 ---
 
 ## Use Case 2: A User (Student or Staff) Registers for an Event
+
+**Use Case Diagram:**
+
+[Use Case Diagram 2](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/blob/main/Sketches/UseCase2.vpp)
 
 **Primary Actor:** User (Student or Staff)
 
