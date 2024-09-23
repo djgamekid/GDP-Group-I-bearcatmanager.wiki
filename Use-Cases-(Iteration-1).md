@@ -142,7 +142,7 @@
 
 **Use Case Diagram:**
 
-[Use Case Diagram 3]()
+[]()
 
 **Primary Actor:** User (Student or Staff)
 
