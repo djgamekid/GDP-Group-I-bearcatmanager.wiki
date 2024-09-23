@@ -135,4 +135,81 @@
          1. The system provides a section or filter on the dashboard where Users can view the events they have registered for.
          2. The system allows the User to cancel their registration if they no longer wish to attend.
 
+
 ---
+
+## Use Case 3: 
+
+**Use Case Diagram:**
+
+[Use Case Diagram 3]()
+
+**Primary Actor:** User (Student or Staff)
+
+**Scope:** Event Ticketing
+
+**Brief:** A User (Student or Staff) can purchase or reserve tickets for an event through the system. The system manages ticket availability, processes payments if applicable, and sends a confirmation and digital ticket to the User.
+
+
+**Stakeholders:** Users (Students and Staff), Admin, University Administration, Payment Processing Service.
+
+**Postconditions**
+
+    > Minimal Guarantees:
+         * The system will update the ticket availability for the event.
+         * The User will receive a confirmation notification and a digital ticket.
+    > Success Guarantees:
+         * The User successfully purchases or reserves a ticket for the event.
+         * The User receives a digital ticket with all necessary event information.
+
+**Preconditions**
+
+    * The system displays a list of events with available tickets.
+    * The User is logged into the system.
+    * The User has a valid payment method.
+
+**Triggers:**
+
+    The User clicks on an event they are interested in and selects the option to purchase or reserve a ticket.
+
+
+**Basic flow:**
+
+    1. 
+    2. 
+    3. 
+    4. 
+    5. 
+    6. 
+    7. 
+    8. 
+    9. 
+
+**Extensions:**
+
+2–3.
+
+    a. 
+        1. 
+        2. 
+
+5-6.
+
+    a. 
+        1. 
+        2. 
+
+7-8
+
+    a. 
+         1. 
+         2. 
+
+9-10
+
+    a. 
+         1. 
+         2. 
+
+
+
