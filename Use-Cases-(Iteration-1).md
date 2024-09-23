@@ -138,7 +138,7 @@
 
 ---
 
-## Use Case 3: 
+## Use Case 3: Ticketing System for Event Management
 
 **Use Case Diagram:**
 
