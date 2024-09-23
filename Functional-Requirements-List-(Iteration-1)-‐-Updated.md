@@ -15,7 +15,8 @@ Bearcat Manager – A Web application that hopes to create an application that c
 8. The system SHALL have a QR code generated with a ticket.
 9. The system SHALL have an attendance manager for checking in event attendees.
 10. The system SHALL authenticate user credentials.
-11. The system SHALL notify the user with an email confirmation of the selected event.
+11. The system SHOULD display a dashboard that hosts upcoming events and pre-selected events.
+12. The system SHALL notify the user with an email confirmation of the selected event.
 
 ### The system SHOULD
 
@@ -24,13 +25,12 @@ Bearcat Manager – A Web application that hopes to create an application that c
 3. The system SHOULD be easily navigable.
 4. The system SHOULD allow users to edit their profiles.
 5. The system SHOULD allow participants to cancel the registration, freeing up the spots for others.
-6. The system SHOULD display a dashboard that hosts upcoming events and pre-selected events.
-7. The system SHOULD be able to filter events based on location and event type.
-8. The system SHOULD allow the user to submit feedback to developers.
-9. The system SHOULD allow the user to receive help on-site via chatbox.
-10. The system SHOULD have an API that controls ticketing to users and attendees.
-11. The system SHOULD sync data in real-time to allow for a seamless experience in navigation.
-12. The system SHOULD NOT store user credentials in plain text.
+6. The system SHOULD be able to filter events based on location and event type.
+7. The system SHOULD allow the user to submit feedback to developers.
+8. The system SHOULD allow the user to receive help on-site via chatbox.
+9. The system SHOULD have an API that controls ticketing to users and attendees.
+10. The system SHOULD sync data in real-time to allow for a seamless experience in navigation.
+11. The system SHOULD NOT store user credentials in plain text.
 
 ### The system MAY
 
