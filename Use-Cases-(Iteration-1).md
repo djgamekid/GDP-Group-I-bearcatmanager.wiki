@@ -225,32 +225,34 @@
 ## Use Case 4: Event Check-In for Registered Users
 
 **Use Case Diagram:**
+![]()
 
+**Primary Actor:** User (Student or Staff)
 
-**Primary Actor:** 
+**Scope:** Event Check-In
 
-**Scope:** 
+**Brief:** A registered User checks into an event on the day of the event. The system verifies the User’s registration, marks them as "checked in," and updates the attendance list. The system can also allow the User to check in via a mobile app or through a Self-service System at the event venue.
 
-**Brief:** 
-
-**Stakeholders:** 
+**Stakeholders:** Users (Students and Staff), Admin, Event Organizers
 
 **Postconditions**
 
     > Minimal Guarantees:
-         * 
-         * 
+         * The system will mark the User as "checked in" for the event.
+         * The system provides a real-time attendance report for event organizers, showing all checked-in attendees.
+       
     > Success Guarantees:
-         * 
-         * 
+         * The User is successfully checked into the event and their attendance is recorded.
+         * The system logs the attendance data for further analytics and reporting.
+         
 **Preconditions**
 
-    * 
-    * 
-    * 
+    * The User is registered for the event.
+    * The event is active (ongoing or about to start).
+    * The system has check-in options available (via app or Self-service System).
 
 **Triggers:**
-
+    The User arrives at the event venue and clicks "Check-In" from the mobile app or checks in using a self-service system at the event location.
     
 **Basic flow:**
 
