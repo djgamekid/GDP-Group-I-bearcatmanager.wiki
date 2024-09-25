@@ -220,3 +220,68 @@
          2. The User can request a refund or cancel their ticket based on the event's policy.
 
 
+---
+
+## Use Case 4: 
+
+**Use Case Diagram:**
+
+
+**Primary Actor:** 
+
+**Scope:** 
+
+**Brief:** 
+
+**Stakeholders:** 
+
+**Postconditions**
+
+    > Minimal Guarantees:
+         * 
+         * 
+    > Success Guarantees:
+         * 
+         * 
+**Preconditions**
+
+    * 
+    * 
+    * 
+
+**Triggers:**
+
+    
+**Basic flow:**
+
+    1. The system displays a "Check-In" button for the event on the User's dashboard or in the mobile app.
+    2. The User selects the event they want to check into and clicks "Check-In."
+    3. The system verifies the User’s registration status for the event.
+    4. Upon successful verification, the system marks the User as "checked in."
+    5. The system updates the event's attendance list to reflect the User's check-in.
+    6. The system sends a confirmation notification to the User, confirming the successful check-in.
+    7. The system updates the event organizer's dashboard to show the User's attendance.
+     
+
+**Extensions:**
+
+2–3.
+
+    a. Self-service Check-In
+        1. The User scans their event QR code or taps their ID card at the event.
+        2. The self-service system displays a confirmation screen, marking the User as "checked in."
+
+4-5.
+
+    a. Error During Check-In
+        1. If the User is not registered, the system displays an error message and prompts them to contact event support.
+        2. The system logs the error for auditing purposes.
+
+6-7
+
+    a. Late Check-In 
+         1. The system allows for a grace period after the event start time for late check-ins.
+         2. If the User checks in after the grace period, the system sends a notification indicating they are late.
+
+
+---
