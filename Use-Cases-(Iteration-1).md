@@ -222,7 +222,7 @@
 
 ---
 
-## Use Case 4: 
+## Use Case 4: Event Check-In for Registered Users
 
 **Use Case Diagram:**
 
