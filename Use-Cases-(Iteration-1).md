@@ -140,7 +140,7 @@
 
 **Use Case Diagram:**
 
-[]()
+![image](https://github.com/user-attachments/assets/29718648-45b2-4351-b31f-a47abe6854e6)
 
 **Primary Actor:** User (Student or Staff)
 
