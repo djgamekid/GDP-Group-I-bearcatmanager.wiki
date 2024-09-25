@@ -95,7 +95,7 @@ What they want from you exactly how they are thinking it, most of the problems f
 
  
 
-Citations 
+References
 
 [1] GeeksforGeeks. (2024, July 24). Requirements Engineering Process in Software Engineering. [https://www.geeksforgeeks.org/software-engineering-requirements-engineering-process/#](https://www.geeksforgeeks.org/software-engineering-requirements-engineering-process/) 
 
