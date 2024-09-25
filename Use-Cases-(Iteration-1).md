@@ -4,8 +4,7 @@
 
 **Use Case Diagram:**
   
-  [Use Case 1 Diagram](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/blob/main/Sketches/UseCase1.vpp)
-
+![image](https://github.com/user-attachments/assets/d2cdc3bb-15ce-4aa1-93ee-e7d18b89e25e)
 
 **Primary Actor:** Admin *(Administrative Director)*
 
@@ -67,8 +66,7 @@
 
 **Use Case Diagram:**
 
-![Use Case Diagram 2](Sketches/UseCase2.png)
-
+![image](https://github.com/user-attachments/assets/d42ca7bc-c153-4a53-a525-6dd2ec9380d4)
 **Primary Actor:** User (Student or Staff)
 
 **Scope:** Event Registration
