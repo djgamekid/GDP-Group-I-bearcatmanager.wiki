@@ -67,7 +67,7 @@
 
 **Use Case Diagram:**
 
-[Use Case Diagram 2](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/blob/main/Sketches/UseCase2.vpp)
+![Use Case Diagram 2](Sketches/UseCase2.png)
 
 **Primary Actor:** User (Student or Staff)
 
