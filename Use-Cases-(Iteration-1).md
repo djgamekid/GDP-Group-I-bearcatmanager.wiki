@@ -225,7 +225,7 @@
 ## Use Case 4: Event Check-In for Registered Users
 
 **Use Case Diagram:**
-![]()
+![image](https://github.com/user-attachments/assets/44d1382c-30fc-464e-8915-979c44837340)
 
 **Primary Actor:** User (Student or Staff)
 
