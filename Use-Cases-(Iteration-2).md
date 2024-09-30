@@ -1,6 +1,6 @@
 # Use Cases for Bearcat Manager
 
-## Use Case 3: Ticketing System for Event Management
+## Use Case 1: Ticketing System for Event Management
 
 **Use Case Diagram:**
 
@@ -85,7 +85,7 @@
 
 
 ---
-## Use Case 4: Event Check-In for Registered Users
+## Use Case 2: Event Check-In for Registered Users
 
 **Use Case Diagram:**
 ![image](https://github.com/user-attachments/assets/44d1382c-30fc-464e-8915-979c44837340)
