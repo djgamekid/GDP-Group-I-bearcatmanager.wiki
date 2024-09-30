@@ -1,3 +1,5 @@
+# Use Cases for Bearcat Manager
+
 ## Use Case 3: Ticketing System for Event Management
 
 **Use Case Diagram:**
