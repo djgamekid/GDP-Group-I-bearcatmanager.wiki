@@ -14,6 +14,7 @@ This is the official wiki for the **Bearcat Manager** project. This documentatio
   - **[Client Meeting II](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Client-Meeting-II)**
 - **[Functional Requirements List (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-1))**
 - **[Functional Requirements List (Iteration 2)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-2))**
+- **[Non-Functional Requirements List (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Non%E2%80%90Functional-Requirements-List-(Iteration-1))**
 - **[Proposed Prototypes](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Proposed-Protoypes)**
 - **[Use Cases (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Use-Cases-(Iteration-1))**
 - **[Investigation Requirements Engineering](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Investigation-Requirements-Engineering-%E2%80%90-Updated)**
