@@ -84,7 +84,7 @@
          2. The User can request a refund or cancel their ticket based on the event's policy.
 
 
----
+
 ## Use Case 2: Event Check-In for Registered Users
 
 **Use Case Diagram:**
@@ -147,6 +147,60 @@
     a. Late Check-In 
          1. The system allows for a grace period after the event start time for late check-ins.
          2. If the User checks in after the grace period, the system sends a notification indicating they are late.
+
+
+---
+
+---
+## Use Case 3: Event Feedback Collection
+
+**Use Case Diagram:**
+![image]()
+
+**Primary Actor:** User (Student or Staff)
+
+**Scope:** Event Feedback
+
+**Brief:** After attending an event, a User provides feedback on their experience. The system collects and analyzes the feedback to help improve future events.
+
+**Stakeholders:** Users (Students and Staff), Admin, Event Organizers
+
+**Postconditions**
+
+    > Minimal Guarantees:
+         * The system will save the feedback provided by the User.
+         * The User will receive a confirmation notification that their feedback has been submitted.
+       
+    > Success Guarantees:
+         * The feedback is successfully recorded and accessible to event organizers for review and analysis.
+         * The system generates a summary report of the feedback for event organizers.
+         
+**Preconditions**
+
+    * The User has attended an event.
+    * The system displays an option for the User to provide feedback.
+
+**Triggers:**
+    The User receives a prompt or notification to provide feedback after attending an event.
+    
+**Basic flow:**
+
+    1. The system sends a feedback prompt to the User after the event has concluded.
+    2. The User clicks on the feedback link or navigates to the feedback section.
+    3. The system displays a feedback form with various questions and rating options.
+    4. The User fills out the feedback form and submits it.
+    5. The system saves the feedback and updates the User's feedback history.
+    6. The system sends a confirmation notification to the User.
+    7. The system generates a summary report for event organizers to review the feedback.
+     
+
+**Extensions:**
+
+2–3.
+
+    a. Feedback Reminders
+        1. The system sends reminder notifications if the User has not provided feedback after a certain period.
+        2. The User can opt-out of receiving further feedback reminders.
 
 
 ---
