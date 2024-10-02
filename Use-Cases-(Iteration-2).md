@@ -204,3 +204,55 @@
 
 
 ---
+
+## Use Case 4: Event Promotion
+
+**Use Case Diagram:**
+
+![image]
+
+**Primary Actor:** Admin (Administrative Director)
+
+**Scope:** Event Promotion
+
+**Brief:** The Admin promotes an event to increase awareness and attendance. The system provides tools for creating promotional materials and sending notifications to potential attendees.
+
+**Stakeholders:**  Admin, Users (Students and Staff), University Administration
+
+**Postconditions**
+
+    > Minimal Guarantees:
+         * The system will save the promotional materials created by the Admin.
+         * The targeted Users will receive notifications about the promoted event.
+    > Success Guarantees:
+         * The event receives increased visibility and a higher number of registrations.
+         * The system tracks the effectiveness of the promotional efforts.
+
+**Preconditions**
+
+    * The Admin has created an event.
+    * The system provides tools for creating and sending promotional materials.
+
+**Triggers:**
+
+    The Admin decides to promote an event to increase attendance.
+
+**Basic flow:**
+
+    1. The Admin logs into the system and navigates to the event promotion section.
+    2. The system provides tools for creating promotional materials (e.g., posters, emails).
+    3. The Admin creates the promotional materials and selects the target audience (e.g., specific student groups, departments).
+    4. The system sends notifications and promotional materials to the selected audience.
+    5. The system tracks the response rate and registration numbers resulting from the promotion.
+    6. The system provides analytics on the effectiveness of the promotional efforts. 
+
+**Extensions:**
+
+2–3.
+
+    a. Social Media Integration:
+        1. The system allows the Admin to share promotional materials on social media platforms.
+        2. The Admin can track engagement metrics from social media promotions.
+
+---
+
