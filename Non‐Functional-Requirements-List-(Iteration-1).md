@@ -15,3 +15,13 @@
 ### Performance
     1. The system will provide real-time synchronization of data as users and admins make their selections.
     2. The site should be able to handle requests of multiple users cocurrently.
+
+### Interoperability
+    1. The system will support common data formats (e.g., JSON, XML, CSV) to ensure easy data exchange between different systems.
+    2. APIs will be RESTful and follow standard practices, allowing external systems to interact with the application efficiently.
+    3. The system will support OAuth 2.0 or other secure authentication methods to enable secure integration with third-party systems.
+
+### Portability
+    1. The system will be platform-independent, capable of running on multiple operating systems (e.g., Windows, Linux, macOS).
+    2. The system will be deployable in different environments, including on-premises servers, cloud platforms (e.g., AWS, Azure), and hybrid cloud environments.
+    3. Containerization: The system will support deployment via containerized solutions (e.g., Docker) to ensure consistency across development, testing, and production environments.
