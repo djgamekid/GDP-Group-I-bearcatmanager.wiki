@@ -33,7 +33,16 @@
 ### Availability
     1. Redundancy: The system will include redundancy measures to ensure continuous availability, even in the case of hardware or software failures.
     2. Load Balancing: Load balancing will be implemented to distribute traffic evenly, preventing any single server from becoming a bottleneck.
+
 ### Maintainability
+    1. Code Documentation: Comprehensive documentation will be maintained for the codebase, facilitating easier updates and modifications.
+    2. Modular Design: The system will have a modular design, allowing individual components to be updated or replaced without affecting the entire 
+       system.
+
 ### Performance Metrics
+    1. Response Time: The system will aim for an average response time of less than 2 seconds under normal load conditions.
+    2. Throughput: The system will handle a minimum of 1000 concurrent users without performance degradation.
+
 ### Reliability
+
 ### Compatibility
