@@ -44,5 +44,8 @@
     2. Throughput: The system will handle a minimum of 1000 concurrent users without performance degradation.
 
 ### Reliability
-
+    1. Backup: Regular backups will be performed to prevent data loss and ensure data integrity.
+    2. Fault Tolerance: The system will be designed to continue functioning correctly even when faults occur, ensuring reliable operation.
 ### Compatibility
+    1. Browser Compatibility: The system will be compatible with major web browsers, including Chrome, Firefox, Safari, and Edge.
+    2. Device Compatibility: The system will be responsive, ensuring a seamless experience across different devices such as desktops, tablets, and smartphones.
