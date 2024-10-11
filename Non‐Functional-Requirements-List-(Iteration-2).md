@@ -10,7 +10,7 @@
     2. User Notification: The system will be capable of notifying all users about new potential events, accommodating an increasing number of users without performance degradation.
 
 ### Usability
-    1.  Simplistic Structure: The website's design will be straightforward and user-friendly, allowing easy navigation across different pages.
+    1. Simplistic Structure: The website's design will be straightforward and user-friendly, allowing easy navigation across different pages.
     2. Interactive Design: Users will experience fluid navigation through the site, aided by interactive buttons and small animations.
 ### Performance
     1. Real-Time Synchronization: The system will synchronize data in real-time, ensuring that any changes made by users or admins are immediately reflected.
