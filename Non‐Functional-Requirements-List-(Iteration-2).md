@@ -28,21 +28,8 @@
 
 ### Stability
     1. Error Handling: The system will include robust error handling to maintain stability and prevent crashes during unexpected situations.
-    2. Uptime: The system will be designed for high availability, with measures in place to ensure minimal downtime.
-
 
 ### Maintainability
     1. Code Documentation: Comprehensive documentation will be maintained for the codebase, facilitating easier updates and modifications.
     2. Modular Design: The system will have a modular design, allowing individual components to be updated or replaced without affecting the entire 
        system.
-
-### Performance Metrics
-    1. Response Time: The system will aim for an average response time of less than 2 seconds under normal load conditions.
-    2. Throughput: The system will handle a minimum of 1000 concurrent users without performance degradation.
-
-### Reliability
-    1. Backup: Regular backups will be performed to prevent data loss and ensure data integrity.
-    2. Fault Tolerance: The system will be designed to continue functioning correctly even when faults occur, ensuring reliable operation.
-### Compatibility
-    1. Browser Compatibility: The system will be compatible with major web browsers, including Chrome, Firefox, Safari, and Edge.
-    2. Device Compatibility: The system will be responsive, ensuring a seamless experience across different devices such as desktops, tablets, and smartphones.
