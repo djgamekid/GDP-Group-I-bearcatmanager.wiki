@@ -66,7 +66,7 @@
 
 **Use Case Diagram:**
 
-![image](https://github.com/user-attachments/assets/d42ca7bc-c153-4a53-a525-6dd2ec9380d4)
+![image](https://github.com/user-attachments/assets/98d0f146-94d5-4346-bbb9-d758e78f628f)
 **Primary Actor:** User (Student or Staff)
 
 **Scope:** Event Registration
