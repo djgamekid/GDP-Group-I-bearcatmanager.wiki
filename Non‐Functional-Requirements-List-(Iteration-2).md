@@ -30,9 +30,6 @@
     1. Error Handling: The system will include robust error handling to maintain stability and prevent crashes during unexpected situations.
     2. Uptime: The system will be designed for high availability, with measures in place to ensure minimal downtime.
 
-### Availability
-    1. Redundancy: The system will include redundancy measures to ensure continuous availability, even in the case of hardware or software failures.
-    2. Load Balancing: Load balancing will be implemented to distribute traffic evenly, preventing any single server from becoming a bottleneck.
 
 ### Maintainability
     1. Code Documentation: Comprehensive documentation will be maintained for the codebase, facilitating easier updates and modifications.
