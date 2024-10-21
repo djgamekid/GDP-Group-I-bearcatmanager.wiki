@@ -25,6 +25,7 @@
 
 ## 4. Ticket Information
 - **Ticket ID**: A unique identifier for each ticket type.
+- **User ID**: A unique identifier for each user (student or staff).
 - **Event ID**: The identifier for the event associated with the ticket.
 - **Type**: The type of ticket (e.g., NOM or VIP).
 - **Price**: The cost of the ticket.
