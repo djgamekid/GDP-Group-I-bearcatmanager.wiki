@@ -51,7 +51,7 @@
 - **Amount**: The amount paid.
 - **Payment Status**: The status of the payment (e.g., completed, pending, failed).
 
-Data Security Plans
+## Data Security Plans
 Initial Plans to Secure Data
 Access Restrictions:
 
