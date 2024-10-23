@@ -47,5 +47,6 @@
 - **Payment ID**: A unique identifier for each payment transaction.
 - **User ID**: The identifier for the user making the payment.
 - **Event ID**: The identifier for the event associated with the payment.
+- **Admin ID**: The identifier for the admin managing the event.
 - **Amount**: The amount paid.
 - **Payment Status**: The status of the payment (e.g., completed, pending, failed).
