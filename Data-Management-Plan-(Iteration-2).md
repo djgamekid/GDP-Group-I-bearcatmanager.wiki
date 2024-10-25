@@ -1,5 +1,5 @@
 # Data Management Page
-![image](https://github.com/user-attachments/assets/2ddf1152-7806-4225-928e-209e5ee5427e)
+![image](https://github.com/user-attachments/assets/8e46e119-5620-472d-bdb8-3784b237c03e)
 # Summary of Data to be Stored
 ## 1. Admin Information
 - **Admin ID**: A unique identifier for each admin.
