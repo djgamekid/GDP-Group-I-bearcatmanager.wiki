@@ -50,6 +50,12 @@
 - **Amount**: The amount paid.
 - **Payment Status**: The status of the payment (e.g., completed, pending, failed).
 
+## 8. Cart
+- **Cart ID**: A unique identifier for each cart.
+- **User ID**: The identifier for the user making the payment.
+- **CreatedAt**: The timestamp for when the cart was created.
+- **Status**: Indicates the current status of the cart (e.g., active, pending, checked out, or abandoned).
+
 # Data Security Plans
 
 ## Initial Plans to Secure Data
