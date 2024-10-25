@@ -49,6 +49,7 @@
 - **Admin ID**: The identifier for the admin managing the event.
 - **Amount**: The amount paid.
 - **Payment Status**: The status of the payment (e.g., completed, pending, failed).
+- **UsercartCartID**: The identifier for the cart associated with this payment transaction, linking the payment to the specific items selected by the user.
 
 ## 8. Cart
 - **Cart ID**: A unique identifier for each cart.
