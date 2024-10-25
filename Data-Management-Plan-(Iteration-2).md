@@ -1,5 +1,5 @@
 # Data Management Page
-![image](https://github.com/user-attachments/assets/636aa90f-8e93-4876-9af4-5f7430757e67)
+![image](https://github.com/user-attachments/assets/b36395b5-779b-46d6-b927-393820b44c43)
 
 # Summary of Data to be Stored
 ## 1. Admin Information
