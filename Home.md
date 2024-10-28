@@ -22,6 +22,7 @@ This is the official wiki for the **Bearcat Manager** project. This documentatio
 - **[Use Cases (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Use-Cases-(Iteration-1))**
 - **[Use Cases (Iteration 2)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Use-Cases-(Iteration-2))**
 - **[Investigation Requirements Engineering](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Investigation-Requirements-Engineering-%E2%80%90-Updated)**
+- **[Seed Data](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Seed-Data)**
 
 ## Overview
 
