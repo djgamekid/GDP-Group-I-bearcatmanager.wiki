@@ -52,6 +52,32 @@
   }
 }
 {
+  "TicketInformation": {
+    "TicketID": "1234567890",
+    "AdminID": "0110101000",
+    "EventID": "0123456789",
+    "Type": "VIP",
+    "Price": "$50.00",
+    "Availability": "100"
+  }
+}
+{
+  "AttendanceRecords": {
+    "AttendanceID": "9876543210",
+    "EventID": "0123456789",
+    "UserID": "0000000001",
+    "Status": "Present"
+  }
+}
+{
+  "NotificationDetails": {
+    "NotificationID": "4567890123",
+    "UserID": "0000000002",
+    "Message": "Your payment for the Football game event is pending. Please complete the payment to confirm your ticket.",
+    "Type": "Payment Reminder"
+  }
+}
+{
   "PaymentInformation": {
     "PaymentID": "10123456",
     "UserID": "0000000001",
