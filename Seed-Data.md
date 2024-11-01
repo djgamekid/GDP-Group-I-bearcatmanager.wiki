@@ -59,6 +59,7 @@
     "Type": "VIP",
     "Price": "$50.00",
     "Availability": "100"
+    "UserID": "0000000001",
   }
 }
 {
