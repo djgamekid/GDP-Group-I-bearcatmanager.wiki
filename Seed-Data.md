@@ -1,5 +1,19 @@
 # Seed Data
 
+### Instructions to implement (utilizing MongoDB):
+Connecting with MongoDB for VS Code
+1. Install MongoDB for VS Code.
+In [VS Code](https://code.visualstudio.com/), open "Extensions" in the left navigation and search for "MongoDB for VS Code." Select the extension and click install.
+2. In VS Code, open the Command Palette.
+Click on "View" and open "Command Palette."
+Search "MongoDB: Connect" on the Command Palette and click on "Connect with Connection String."
+3. Connect to your MongoDB deployment.
+Paste your connection string into the Command Palette.
+
+    *(Not shown as our database isn't directly linked and shows sensitive password)*
+
+---
+
 ### This data will be used in future demos to demonstrate the pathing of information and will be updatable through API calls.
 
 * *Note this data is to be used in our future web application as "dummy data" and will not be included in the final deliverable.*
