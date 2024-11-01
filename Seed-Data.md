@@ -51,3 +51,49 @@
     "date": "2023-11-15T17:30:00.000Z"
   }
 }
+{
+  "PaymentInformation": {
+    "PaymentID": "10123456",
+    "UserID": "0000000001",
+    "EventID": "0123456789",
+    "AdminID": "0110101000",
+    "Amount": "$150.00",
+    "PaymentStatus": "Completed",
+    "UsercartCartID": "60013003"
+  }
+}
+"PaymentInformation": {
+    "PaymentID": "10123456",
+    "UserID": "0000000001",
+    "EventID": "0123456789",
+    "AdminID": "0110101000",
+    "Amount": "$150.00",
+    "PaymentStatus": "Completed",
+    "UsercartCartID": "60013003"
+  }
+{
+  "PaymentInformation": {
+    "PaymentID": "564654321",
+    "UserID": "0000000002",
+    "EventID": "0123456789",
+    "AdminID": "0110101000",
+    "Amount": "$75.00",
+    "PaymentStatus": "Pending",
+    "UsercartCartID": "70014004"
+  },
+}
+{
+"Cart": {
+    "CartID": "60013003",
+    "UserID": "0000000001",
+    "CreatedAt": "2024-10-25T14:45:00Z",
+    "Status": "Active"
+  }
+"Cart": {
+    "CartID": "70014004",
+    "UserID": "0000000002",
+    "CreatedAt": "2024-10-25T15:00:00Z",
+    "Status": "Pending"
+  }
+}
+```
