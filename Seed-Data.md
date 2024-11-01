@@ -2,6 +2,8 @@
 
 ### This data will be used in future demos to demonstrate the pathing of information and will be updatable through API calls.
 
+* *Note this data is to be used in our future web application as "dummy data" and will not be included in the final deliverable.*
+
 ```
 {
   "admin": {
