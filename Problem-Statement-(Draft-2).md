@@ -1,9 +1,5 @@
-Currently, Northwest has flaws and inefficiencies when creating and attending events on campus. The current system has both user and admin issues regarding ticket viewing, purchasing, and attendance verification. Here's a more detailed explanation of each end user.
-
-Organizers
-
-When attempting to create an event, organizers have hassles going between multiple internal websites to find and book rooms on campus. Organizers also have to work around not being able to see the analytics of their events cohesively. There's currently no specific way to see non-student attendees at events.
-
-Attendees
-
-Students are also not able to see events and have trouble purchasing tickets while checking in with their IDs. Non-students aren't able to get the same reminders that students receive which creates a disparity.
+The current campus event system has inefficiencies for both users and administrators, particularly in ticket viewing, purchasing, and attendance verification.
+Organizers face challenges navigating multiple websites for event creation, including booking rooms and managing event details across various internal systems.
+There is a lack of cohesive analytics for organizers, limiting their ability to track event performance and understand attendance demographics, especially for non-students.
+Students struggle to find and purchase tickets due to limited event visibility, while check-in processes using student IDs are inefficient and cause delays.
+Non-student attendees miss out on reminders and updates, creating unequal access to event information compared to students and potentially affecting participation.
