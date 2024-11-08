@@ -19,6 +19,7 @@ This is the official wiki for the **Bearcat Manager** project. This documentatio
 - **[Data Management Plan (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Data-Management-Plan-(Iteration-1))**
 - **[Data Management Plan (Iteration 2)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Data-Management-Plan-(Iteration-2))**
 - **[Proposed Prototypes](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Proposed-Protoypes)**
+- **[Proposed Protoypes (Iteration 2)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Proposed-Prototypes-(Iteration-2))**
 - **[Use Cases (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Use-Cases-(Iteration-1))**
 - **[Use Cases (Iteration 2)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Use-Cases-(Iteration-2))**
 - **[Investigation Requirements Engineering](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Investigation-Requirements-Engineering-%E2%80%90-Updated)**
