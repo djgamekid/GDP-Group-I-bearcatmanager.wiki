@@ -150,109 +150,139 @@
 
 
 ---
-
----
-## Use Case 3: Event Feedback Collection
+## Use Case 3: Creating Events for Students & Staff
 
 **Use Case Diagram:**
-![image]()
+  
+![image](https://github.com/user-attachments/assets/d2cdc3bb-15ce-4aa1-93ee-e7d18b89e25e)
 
+**Primary Actor:** Admin *(Administrative Director)*
+
+**Scope:** Admin
+
+**Brief:** The Admin inserts information regarding an event idea that details the idea itself, time, location, and date. This event is then monitored with analytics and a list of accepted invites from students and staff.
+
+
+**Stakeholders:** *Admin, University Administration*
+
+**Postconditions**
+
+    > Minimal Guarantees:
+         * The Admin will have a monitorable event with notifications sent to students and staff after one signs up.
+
+    > Success Guarantees:
+         * An event card that is viewable by Users and updatable by the Admin.
+
+
+**Preconditions**
+
+    The system lists event spaces available to the Admin
+
+**Triggers:**
+
+
+    The Admin clicks on an interface button to "Create a new Event"
+
+**Basic flow:**
+
+    1. The system will present a dashboard of analytics regarding any events previously created or a message to create one if none are created.
+    2. The system will have a button interface that links to a form page for the Admin to insert information.
+    3. The system will list a series of fillable tabs along with a generated list of locations to select from.
+    4. The Admin inputs the necessary information and clicks a save which will send the information to be stored and viewed.
+    5. The system returns the Admin to the dashboard with the viewable card that presents the information in a styled manner.
+
+
+**Extensions:**
+
+1–2.
+
+    a. Welcome Message
+        1. The system has a simple greeting after an Admin login.
+
+    b. Editable from Dashboard
+        1. The system displays a button for each created event.
+        2. The system does not display the aforementioned button if time has passed the set time.
+
+4-5.
+
+    a. Alert Confirming Input
+        1. The system provides an alert pop-up ensuring the data entered is correct.
+
+    b. Event Notification of Success
+        1. The system sends a notification to the Admin of a successful creation.
+---
+
+## Use Case 4: A User (Student or Staff) Registers for an Event
+
+**Use Case Diagram:**
+
+![image](https://github.com/user-attachments/assets/98d0f146-94d5-4346-bbb9-d758e78f628f)
 **Primary Actor:** User (Student or Staff)
 
-**Scope:** Event Feedback
+**Scope:** Event Registration
 
-**Brief:** After attending an event, a User provides feedback on their experience. The system collects and analyzes the feedback to help improve future events.
+**Brief:** A User views a list of upcoming events, selects an event they are interested in, and completes the registration process. The system then updates the event's attendee list and sends a confirmation notification to the User.
 
-**Stakeholders:** Users (Students and Staff), Admin, Event Organizers
+
+**Stakeholders:** Users (Students and Staff), Admin, University Administration
 
 **Postconditions**
 
     > Minimal Guarantees:
-         * The system will save the feedback provided by the User.
-         * The User will receive a confirmation notification that their feedback has been submitted.
-       
+         * The system will update the list of attendees for the event.
+         * The User will receive a confirmation notification of their registration.
     > Success Guarantees:
-         * The feedback is successfully recorded and accessible to event organizers for review and analysis.
-         * The system generates a summary report of the feedback for event organizers.
-         
+         * The User successfully registers for the event.
+         * The User receives all necessary information about the event (e.g., date, time, location) in the confirmation notification.
+
 **Preconditions**
 
-    * The User has attended an event.
-    * The system displays an option for the User to provide feedback.
+    * The system displays a list of upcoming events available for registration.
+    * The User is logged into the system.
 
 **Triggers:**
-    The User receives a prompt or notification to provide feedback after attending an event.
-    
+
+    The User clicks on an event they are interested in from the list of upcoming events.
+
+
 **Basic flow:**
 
-    1. The system sends a feedback prompt to the User after the event has concluded.
-    2. The User clicks on the feedback link or navigates to the feedback section.
-    3. The system displays a feedback form with various questions and rating options.
-    4. The User fills out the feedback form and submits it.
-    5. The system saves the feedback and updates the User's feedback history.
-    6. The system sends a confirmation notification to the User.
-    7. The system generates a summary report for event organizers to review the feedback.
-     
+    1. The system presents the User with a dashboard or list of upcoming events.
+    2. The User selects an event they are interested in by clicking on it.
+    3. The system displays the event details, including date, time, location, and description.
+    4. The User clicks the "Register" button for the event.
+    5. The system prompts the User to confirm their registration.
+    6. The User confirms their registration.
+    7. The system updates the event's attendee list with the User's information.
+    8. The system sends a confirmation notification to the User, containing the event details and a confirmation message.
+    9. The system returns the User to the dashboard or list of events, where they can see their registered events.
 
 **Extensions:**
 
 2–3.
 
-    a. Feedback Reminders
-        1. The system sends reminder notifications if the User has not provided feedback after a certain period.
-        2. The User can opt-out of receiving further feedback reminders.
+    a. Event Filtering
+        1. The system allows the User to filter events by categories such as date, type, or location.
+        2. The system displays the filtered list of events based on the User's selection.
 
+5-6.
 
----
+    a. Registration Confirmation Alert
+        1. The system provides a pop-up alert to confirm the User's intent to register for the event.
+        2. The User has the option to cancel or confirm the registration in the pop-up alert.
 
-## Use Case 4: Event Promotion
+7-8
 
-**Use Case Diagram:**
+    a. Notification Preferences
+         1. The system checks the User's notification preferences (email, SMS, in-app notification) and sends the confirmation accordingly.
+         2. The system logs the notification sent to the User for auditing purposes.
 
-![image]
+9-10
 
-**Primary Actor:** Admin (Administrative Director)
+    a. View Registered Events
+         1. The system provides a section or filter on the dashboard where Users can view the events they have registered for.
+         2. The system allows the User to cancel their registration if they no longer wish to attend.
 
-**Scope:** Event Promotion
-
-**Brief:** The Admin promotes an event to increase awareness and attendance. The system provides tools for creating promotional materials and sending notifications to potential attendees.
-
-**Stakeholders:**  Admin, Users (Students and Staff), University Administration
-
-**Postconditions**
-
-    > Minimal Guarantees:
-         * The system will save the promotional materials created by the Admin.
-         * The targeted Users will receive notifications about the promoted event.
-    > Success Guarantees:
-         * The event receives increased visibility and a higher number of registrations.
-         * The system tracks the effectiveness of the promotional efforts.
-
-**Preconditions**
-
-    * The Admin has created an event.
-    * The system provides tools for creating and sending promotional materials.
-
-**Triggers:**
-
-    The Admin decides to promote an event to increase attendance.
-
-**Basic flow:**
-
-    1. The Admin logs into the system and navigates to the event promotion section.
-    2. The system provides tools for creating promotional materials (e.g., posters, emails).
-    3. The Admin creates the promotional materials and selects the target audience (e.g., specific student groups, departments).
-    4. The system sends notifications and promotional materials to the selected audience.
-    5. The system tracks the response rate and registration numbers resulting from the promotion.
-    6. The system provides analytics on the effectiveness of the promotional efforts. 
-
-**Extensions:**
-
-2–3.
-
-    a. Social Media Integration:
-        1. The system allows the Admin to share promotional materials on social media platforms.
-        2. The Admin can track engagement metrics from social media promotions.
 
 ---
 
