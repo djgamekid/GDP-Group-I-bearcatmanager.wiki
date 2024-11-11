@@ -7,6 +7,9 @@ This is the official wiki for the **Bearcat Manager** project. This documentatio
 - **[Project Repository](https://github.com/djgamekid/bearcatmanager/wiki/Project-Repository)**
 - **[Problem Statement](https://github.com/djgamekid/bearcatmanager/wiki/Problem-Statement)**
 - **[Problem Statement (Iteration 2)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Problem-Statement-(Iteration-2))**
+
+## Project Information
+
 - **[Project Charter](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Project-Charter)**
 - **[About the Developers](https://github.com/djgamekid/bearcatmanager/wiki/About-the-Developers)**
 
