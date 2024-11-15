@@ -2,6 +2,7 @@
 
 This is the official wiki for the **Bearcat Manager** project. This documentation is designed to help you navigate the project's components and provide essential information about our development process.
 
+- **[Software Requirement Specification](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Software-Requirements-Specification-(SRS))**
 - **[Project Repository](https://github.com/djgamekid/bearcatmanager/wiki/Project-Repository)**
 - **[Problem Statement](https://github.com/djgamekid/bearcatmanager/wiki/Problem-Statement)**
 - **[Problem Statement (Iteration 2)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Problem-Statement-(Iteration-2))**
