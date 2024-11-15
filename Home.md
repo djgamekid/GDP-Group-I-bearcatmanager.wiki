@@ -2,22 +2,14 @@
 
 This is the official wiki for the **Bearcat Manager** project. This documentation is designed to help you navigate the project's components and provide essential information about our development process.
 
-## Table of Contents
-
 - **[Project Repository](https://github.com/djgamekid/bearcatmanager/wiki/Project-Repository)**
 - **[Problem Statement](https://github.com/djgamekid/bearcatmanager/wiki/Problem-Statement)**
 - **[Problem Statement (Iteration 2)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Problem-Statement-(Iteration-2))**
-
-## Project Information
-
 - **[Project Charter](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Project-Charter)**
 - **[About the Developers](https://github.com/djgamekid/bearcatmanager/wiki/About-the-Developers)**
 
-- **Client Meetings**
-  - **[Client Meeting I](https://github.com/djgamekid/bearcatmanager/wiki/Client-Meeting-I)**
-  - **[Client Meeting II](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Client-Meeting-II)**
-
-## Design
+- **[Client Meeting I](https://github.com/djgamekid/bearcatmanager/wiki/Client-Meeting-I)**
+- **[Client Meeting II](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Client-Meeting-II)**
 
 - **[Functional Requirements List (Iteration 1)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-1))**
 - **[Functional Requirements List (Iteration 2)](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-2))**
@@ -32,7 +24,5 @@ This is the official wiki for the **Bearcat Manager** project. This documentatio
 - **[Investigation Requirements Engineering](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Investigation-Requirements-Engineering-%E2%80%90-Updated)**
 
 - **[Seed Data](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Seed-Data)**
-
-## Overview
 
 ---
