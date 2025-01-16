@@ -16,7 +16,6 @@ Remember that tasks need to be small and precise.  For example, if a student in 
 ||2. Draw a more detailed draft of the mobile app|2. pdf scans of the sketchbook|
 ||3. Find the styles for northwest (ie. hex colors, fonts)|3. A link to the style guide|
 |Darren            |                       |                |
-
 |Sai            |                       |                |
 |Manikala            |                       |                |
 
