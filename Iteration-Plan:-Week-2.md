@@ -1,0 +1,25 @@
+Group assignment
+
+Your group must write an iteration plan for next week.  You are to do this in Markdown using on your wiki (much in the same way we did for GDP I)
+
+Your iteration plan MUST contain the following:
+
+What tasks from the previous iteration plan did not get completed?  Why did they not get completed?
+Which tasks from the previous iteration plan will you move to this current plan?
+An assignment of tasks to each group member
+A concrete plan for demonstrating that every task has been completed.
+Remember that tasks need to be small and precise.  For example, if a student in a group had the name "Alice", you might have:
+
+| Name       | Task                  | Verification   |
+|------------|-----------------------|----------------|
+|Anthony| 1. Set up xcode Environment|1. Screenshot of Xcode|
+||2. Draw a more detailed draft of the mobile app|2. pdf scans of the sketchbook|
+||3. Find the styles for northwest (ie. hex colors, fonts)|3. A link to the style guide|
+|Darren            |                       |                |
+
+|Sai            |                       |                |
+|Manikala            |                       |                |
+
+You must submit a link to your iteration plan and include it on your main wiki page.
+
+Attached a Wiki page link in the file uploaded. 
