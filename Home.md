@@ -27,3 +27,6 @@ This is the official wiki for the **Bearcat Manager** project. This documentatio
 - **[Seed Data](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Seed-Data)**
 
 ---
+
+# Semester 2 #
+- **[Week 2 Iteration plan](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Iteration-Plan:-Week-2)**
