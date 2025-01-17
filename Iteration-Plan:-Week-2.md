@@ -22,7 +22,3 @@ Remember that tasks need to be small and precise.  For example, if a student in 
 ||2.Event Creation and Management Features Development.|2. Screen shots of Web pages|
 ||3. Searching for premade code for Unique QR code ticket generation|3. Screen shots for Flowcode website for QR code generation|
 |Manikala            |                       |                |
-
-You must submit a link to your iteration plan and include it on your main wiki page.
-
-Attached a Wiki page link in the file uploaded. 
