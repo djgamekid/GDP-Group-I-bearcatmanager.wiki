@@ -18,7 +18,9 @@ Remember that tasks need to be small and precise.  For example, if a student in 
 |Darren| 1. Setup Jira for Project Management|1. Screenshot of Jira Board and link to project board|
 ||2. Assign tasks to members|2. Teams screenshot of conversations |
 ||3. Setup final product repository|3. A link to GitHub Repo|
-|Sai|1. Firebase Project Setup for Authentication and Firestore Database.|2. User Authentication (Firebase Integration).|3.	Event Creation and Management Features Development.
+|Sai|1. Firebase Project Setup for Authentication and Firestore Database.|1. Working on User Authentication|
+||2.Event Creation and Management Features Development.|2.Website prototype|
+||3. Unique ticket QR code generation|3.Working on QR code Ticket generation|
 |Manikala            |                       |                |
 
 You must submit a link to your iteration plan and include it on your main wiki page.
