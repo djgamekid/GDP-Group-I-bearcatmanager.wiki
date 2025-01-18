@@ -21,4 +21,5 @@ Remember that tasks need to be small and precise.  For example, if a student in 
 |Sai|1. Firebase Project Setup for Authentication and Firestore Database.|1. Screen shots of Firebase board|
 ||2.Event Creation and Management Features Development.|2. Screen shots of Web pages|
 ||3. Searching for premade code for Unique QR code ticket generation|3. Screen shots for Flowcode website for QR code generation|
-|Manikala            |                       |                |
+|Manikala|1.Setting up Jira board|1.Screenshot of Jira board|
+||2.Adding cart to the project|2.Screenshot of cart|
