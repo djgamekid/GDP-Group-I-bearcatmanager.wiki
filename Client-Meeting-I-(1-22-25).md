@@ -1,1 +1,30 @@
 # Client Meeting I
+
+***Members Present:***
+* Darren Ross
+* Anthony Jack
+* Manikala
+* Sai Achyuth Konda
+
+***Meeting Agenda:***
+ 
+Establish a basis for our project. Converse and solidify a final project product for the upcoming research contest and the class deliverable overall.
+
+***Questions Asked:***
+- Anthony Jack: What specific tools and frameworks are recommended or required for effective testing of our application?
+- Darren Ross: Would a Scanner IoT implementation be considered enough for our research contest?
+- Darren Ross: 
+
+***Answers Received:***
+- The
+- That's considered a rather normal process. I prefer that you implement AI on your website.
+- The titles
+
+***Action Items:***
+- The proposed abstract for the contest
+- A detailed plan for each week of development processes
+- A workflow diagram illustrating the user journey and interactions with the application (aka Jira board)
+
+***Next Meeting***
+
+Wednesday, Jan 29, 2025
