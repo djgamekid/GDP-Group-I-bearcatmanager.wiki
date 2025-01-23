@@ -30,3 +30,4 @@ This is the official wiki for the **Bearcat Manager** project. This documentatio
 
 # Semester 2 #
 - **[Week 2 Iteration plan](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Iteration-Plan:-Week-2)**
+- **[Client Meeting I](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Client-Meeting-I-(1-22-25))**
