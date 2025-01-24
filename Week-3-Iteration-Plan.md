@@ -15,14 +15,14 @@ Remember that tasks need to be small and precise.  For example, if a student in 
 
 | Name       | Task                  | Verification   |
 |------------|-----------------------|----------------|
-|Anthony| 1. Set up xcode Environment|1. Screenshot of Xcode|
+|Anthony| 1. Set up Xcode Environment|1. Screenshot of Xcode|
 ||2. Draw a more detailed draft of the mobile app|2. pdf scans of the sketchbook|
 ||3. Find the styles for northwest (ie. hex colors, fonts)|3. A link to the style guide|
 |Darren| 1. Setup Jira for Project Management|1. Screenshot of Jira Board and link to project board|
 ||2. Assign tasks to members|2. Teams screenshot of conversations |
 ||3. Setup final product repository|3. A link to GitHub Repo|
-|Sai|1. Firebase Project Setup for Authentication and Firestore Database.|1. Screen shots of Firebase board|
-||2.Event Creation and Management Features Development.|2. Screen shots of Web pages|
-||3. Searching for premade code for Unique QR code ticket generation|3. Screen shots for Flowcode website for QR code generation|
+|Sai|1. Firebase Project Setup for Authentication and Firestore Database.|1. Screenshots of Firebase board|
+||2. Writing CRUD Functionalities.|2. Screenshots of codes in VS code|
+||3. Updating Collections in Firebase based on ER diagram|3. Screenshots of Collections in Firebase |
 |Manikala|1.Setting up Jira board|1.Screenshot of Jira board|
 ||2.Adding cart to the project|2.Screenshot of cart|
