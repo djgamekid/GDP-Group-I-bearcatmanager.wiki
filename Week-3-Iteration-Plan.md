@@ -16,8 +16,7 @@ Remember that tasks need to be small and precise.  For example, if a student in 
 | Name       | Task                  | Verification   |
 |------------|-----------------------|----------------|
 |Anthony| 1. Set up Xcode Environment|1. Screenshot of Xcode|
-||2. Draw a more detailed draft of the mobile app|2. pdf scans of the sketchbook|
-||3. Find the styles for northwest (ie. hex colors, fonts)|3. A link to the style guide|
+||2. Draw a detailed draft of the web  app|2. pdf scans of the sketchbook|
 |Darren| 1. Setup Jira for Project Management|1. Screenshot of Jira Board and link to project board|
 ||2. Assign tasks to members|2. Teams screenshot of conversations |
 ||3. Setup final product repository|3. A link to GitHub Repo|
