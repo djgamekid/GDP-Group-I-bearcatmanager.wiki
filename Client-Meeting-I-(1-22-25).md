@@ -16,7 +16,7 @@ Establish a basis for our project. Converse and solidify a final project product
 - Darren Ross: 
 
 ***Answers Received:***
-- The
+- The specific tools are up to your team but you will need to consider testing and what kind of things you will need to test, because testing is a big part of the development.
 - That's considered a rather normal process. I prefer that you implement AI on your website.
 - The titles
 
