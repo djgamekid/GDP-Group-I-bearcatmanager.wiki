@@ -16,9 +16,9 @@ Establish a basis for our project. Converse and solidify a final project product
 - Darren Ross: What should be finished before the contest date?
 
 ***Answers Received:***
-- The specific tools are up to your team but you will need to consider testing and what kind of things you will need to test because testing is a big part of the development.
+The specific tools are up to your team, but you will need to consider testing and what you will need to test because testing is a big part of development.
 - That's considered a rather normal process. I prefer that you implement AI on your website.
-- The abstract and research poster will need to be completed
+- The abstract and research poster will need to be completed before the submission deadline.
 
 ***Action Items:***
 - The proposed abstract for the contest
