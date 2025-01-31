@@ -24,4 +24,8 @@
 ||3. Linking the Database to the Ticket Generation|3. Screenshots of Codes of Ticket Generation |
 ||4. Adding Logic to add Different Entities to the DB|4. Screenshots of the Codes in VS Code |
 |Manikala|1. Ensuring the creation of Firebase ID for linking CRUD operations|1. Screenshot of code successfully written|
-||2. Verifying the updated JSON objects |2. Screenshot of Firebase|
+||2. Verifying the updated JSON objects |2. Screenshot of code in vs code|
+||3.Connect Backend tools into BEM project.|3.Screenshot of Firebase|
+||4.Create temp page for view/editing/deleting.|4.Screenshot of vs code|
+||5.Creating temp page for creating elements.|5.Screenshot of vs code|
+||6.Path web pages with simple redirects.|6.Screenshot of pages|
