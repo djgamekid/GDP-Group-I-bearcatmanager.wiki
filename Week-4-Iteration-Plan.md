@@ -1,10 +1,7 @@
 *What tasks from the previous iteration plan did not get completed?*
 
-**XCode environment setup, and boilerplate pages for project**
 
 *Why did they not get completed?*
-
-- **Anthony's Macbook failed to be delivered as expected**
 
 - **We need more evaluation on our final design**
 
@@ -18,8 +15,9 @@
 
 | Name       | Task                  | Verification   |
 |------------|-----------------------|----------------|
-|Anthony|1. Set up Xcode Environment|1. Screenshot of Xcode|
-||2. Draw a detailed draft of the web app|2. PDF scans of the sketchbook|
+|Anthony|1. Login & Registration Functionality|1.Demostration of the functionality|
+||2. User entity Creation|2. screen shots of firebase|
+||2. Firebase Authentication set up |2. screen shots of firebase auth|
 |Darren|1. Implementing Tailwind into project|1. Screenshot of the terminal with successful confirmation|
 ||2. Creating boilerplate code for pages|2. Successful build of React application running|
 |Sai|1. Firebase Project Setup for Authentication and Firestore Database.|1. Screenshots of Firebase board|
