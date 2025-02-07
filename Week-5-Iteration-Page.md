@@ -17,7 +17,7 @@
 |------------|-----------------------|----------------|
 |Anthony|1. Events pulled down into app |1.Demonstration of the functionality|
 ||2. password reset functionality|2. screenshot of email |
-||2. display featured events|2. demo of functionality|
+||3. display featured events|3. Demonstration of functionality|
 |Darren|1. Creating a fully navigable admin web app|1. A demonstration of the website running locally|
 ||2. Setting up GitHub actions on the new repo|2. Screenshot of the settings on GitHub|
 |Sai|1. Create Login Functions|1. I will update Screenshots of the Registration and Login Pages |
