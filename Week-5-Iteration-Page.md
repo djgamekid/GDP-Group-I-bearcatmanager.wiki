@@ -3,7 +3,7 @@
 
 *Why did they not get completed?*
 
-- **We need more evaluation on our final design**
+- **
 
 *Which tasks from the previous iteration plan will you move to this current plan?*
 - **Web App designs**
