@@ -1,12 +1,13 @@
 *What tasks from the previous iteration plan did not get completed?*
 - **Creating boilerplate pages for admin**
-- ** Creating Login Functions**
-- ** Linking the Database to the Ticket Generation**
-- ** Adding Logic to add Different Entities to the DB**
+- **Creating Login Functions**
+- **Linking the Database to the Ticket Generation**
+- **Adding Logic to add Different Entities to the DB**
 
 *Why did they not get completed?*
 
-- ** Geeting errors while connecting to the Database for Login Functions and Ticket Generation in the Web application**
+- **Geeting errors while connecting to the Database for Login Functions and Ticket Generation in the Web application**
+- **Functions were not properly implemented which delayed components from being installed
 
 *Which tasks from the previous iteration plan will you move to this current plan?*
 - **Web App designs**
