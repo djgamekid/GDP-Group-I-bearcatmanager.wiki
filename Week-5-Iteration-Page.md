@@ -7,7 +7,7 @@
 *Why did they not get completed?*
 
 - **Getting errors while connecting to the Database for Login Functions and Ticket Generation in the Web application**
-- **Functions were not properly implemented which delayed components from being installed
+- **Functions were not properly implemented which delayed components from being installed**
 
 *Which tasks from the previous iteration plan will you move to this current plan?*
 - **Web App designs**
