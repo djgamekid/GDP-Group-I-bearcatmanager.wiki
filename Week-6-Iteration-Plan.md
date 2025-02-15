@@ -8,8 +8,8 @@
 *Why did they not get completed?*
 
 - **Getting errors while connecting to the Database for Ticket Generation in the Web application**
-- **Functions were not properly implemented which delayed components from being installed **
-- ** Waiting on Admin functionality to be added so I can implement the user functionality **
+- **Functions were not properly implemented which delayed components from being installed**
+- **Waiting on Admin functionality to be added to implement the user functionality**
 
 *Which tasks from the previous iteration plan will you move to this current plan?*
 - **Web App designs**
@@ -28,7 +28,7 @@
 |Anthony|1. Events pulled down into app |1.Demonstration of the functionality|
 ||2. password reset functionality|2. screenshot of email |
 ||3. display featured events|3. Demonstration of functionality|
-|Darren|1. Creating a fully navigable admin web app|1. A demonstration of the website running locally|
+|Darren|1. Implement User Pages|1. A demonstration of the website running locally|
 ||2. Setting up GitHub actions on the new repo|2. Screenshot of the settings on GitHub|
 |Sai|1. Linking the Database to the Ticket Generation|1. Screenshots of Codes of Ticket Generation|
 ||2. Adding Logic to add Different Entities to the DB|2. Screenshots of the Codes in VS Code |
