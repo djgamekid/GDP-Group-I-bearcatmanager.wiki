@@ -33,3 +33,5 @@
 |Manikala|1. Create a temp page for viewing/editing/deleting|1. Screenshot of vs code|
 ||2.Creating a temp page for creating elements.|2. Screenshot of vs code|
 ||3.Path web pages with simple redirects.|3. Screenshot of pages|
+||4. Creating elements in event page.|4. Screenshot of pages|
+||5. Creating Navigation between pages.|5. Screenshot of vs code|
