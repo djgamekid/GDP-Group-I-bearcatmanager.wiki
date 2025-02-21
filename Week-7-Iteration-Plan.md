@@ -30,6 +30,7 @@
 ||3. display featured events|3. Demonstration of functionality|
 |Darren|1. Implement Template of User Pages|1. A demonstration of the website running locally|
 ||2. Basic Navigation for User Page|2. A demonstration of the website running locally|
+||3. Implement database events into admin view|3. A demonstration of the website running locally|
 |Sai|1. Linking the Database to the Ticket Generation|1. Screenshots of Codes of Ticket Generation|
 ||2. Adding Logic to add Different Entities to the DB|2. Screenshots of the Codes in VS Code |
 |Manikala|1. Create a temp page for viewing/editing/deleting|1. Screenshot of vs code|
