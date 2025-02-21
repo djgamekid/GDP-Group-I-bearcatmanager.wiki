@@ -34,5 +34,6 @@ This is the official wiki for the **Bearcat Manager** project. This documentatio
 - **[Week 4 Iteration Plan](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Week-4-Iteration-Plan)**
 - **[Week 5 Iteration Plan](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Week-5-Iteration-Page)**
 - **[Week 6 Iteration Plan](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Week-6-Iteration-Plan)**
+- **[Week 7 Iteration Plan](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Week-7-Iteration-Plan)**
 - **[Client Meeting I](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Client-Meeting-I-(1-22-25))**
 - **[Client Meeting II](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Client-Meeting-II-(1-27-25))**
