@@ -29,7 +29,7 @@
 ||2. Basic Navigation for User Page|2. A demonstration of the website running locally|
 ||3. Implement database events into admin view|3. A demonstration of the website running locally|
 |Sai|1. Linking the Database to the Ticket Generation|1. Screenshots of Codes of Ticket Generation|
-||2. Adding Logic to add Different Entities to the DB|2. Screenshots of the Codes in VS Code |
+||2. Ticket Generation|2. Screenshots of the Codes in VS Code |
 |Manikala|1. Create a temp page for viewing/editing/deleting|1. Screenshot of vs code|
 ||2.Creating a temp page for creating elements.|2. Screenshot of vs code|
 ||3.Path web pages with simple redirects.|3. Screenshot of pages|
