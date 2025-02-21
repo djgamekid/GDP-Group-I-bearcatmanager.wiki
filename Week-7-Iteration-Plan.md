@@ -2,7 +2,6 @@
 - **Linking the Database to the Ticket Generation**
 - **Adding Logic to add Different Entities to the DB**
 - **Events pulled down into (iOS)app**
-- 
 - **Display featured events(iOS)**
 
 *Why did they not get completed?*
