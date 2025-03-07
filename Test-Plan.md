@@ -1,8 +1,8 @@
-# Test Plan
+# Bearcat Event Manager Test Plan
 
-## [Project Name]
+## *Bearcat Event Manager*
 
-## Last updated: [date]
+## Last updated: 03/07/2025
 
 ----
 
