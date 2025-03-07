@@ -4,7 +4,7 @@
 
 *Why did they not get completed?*
 
-- **Attempting to pull events failed without image correlation**
+- **Attempting to pull events failed without image imports**
 - **Website overhaul changed plans with mobile app**
 
 *Which tasks from the previous iteration plan will you move to this current plan?*
