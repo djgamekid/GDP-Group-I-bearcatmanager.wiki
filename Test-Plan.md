@@ -16,6 +16,7 @@ Include here (at minimum) links to:
 
 * Project description/summary/charter
 * Functional Requirements Documentation
+https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-2)
 
 ### Features
 
