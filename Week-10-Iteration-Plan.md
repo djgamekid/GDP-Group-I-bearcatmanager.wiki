@@ -28,7 +28,7 @@
 |Darren|1. Implement Template of User Pages|1. A demonstration of the website running locally|
 ||2. Basic Navigation for User Page|2. A demonstration of the website running locally|
 ||3. Implement database events into admin view|3. A demonstration of the website running locally|
-|Sai|1. Linking the Database to the Ticket Generation|1. Screenshots of Codes of Ticket Generation|
+|Sai|1. Check-in Using QR code|1. Screenshots of Codes of QR Code|
 ||2. Ticket Generation|2. Screenshots of the Codes in VS Code |
 |Manikala|1. Creating, viewing ,deleting elements in event page.|1. Screenshot of pages|
 ||2. Creating Navigation between pages.|2. Screenshot of vs code|
