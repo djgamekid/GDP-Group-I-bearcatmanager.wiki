@@ -1,13 +1,14 @@
 *What tasks from the previous iteration plan did not get completed?*
-- **Events pulled down into (iOS)**
-- **Display featured events(iOS)**
+- **Events pulled into app (iOS)**
+- **Display featured events (iOS)**
 
 *Why did they not get completed?*
 
-*
+- **Attempting to pull events failed without image correlation**
+- **Website overhaul changed plans with mobile app**
 
 *Which tasks from the previous iteration plan will you move to this current plan?*
-- **Events pulled down into (iOS)app**
+- **Events pulled down into (iOS)**
 - **Display featured events(iOS)**
 
 
