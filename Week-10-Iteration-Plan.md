@@ -1,19 +1,12 @@
 *What tasks from the previous iteration plan did not get completed?*
-- **Linking the Database to the Ticket Generation**
-- **Adding Logic to add Different Entities to the DB**
-- **Events pulled down into (iOS)app**
+- **Events pulled down into (iOS)**
 - **Display featured events(iOS)**
 
 *Why did they not get completed?*
 
-- **Getting errors while connecting to the Database for Ticket Generation in the Web application**
-- **Functions were not properly implemented which delayed components from being installed**
-- **Waiting on Admin functionality to be added to implement the user functionality** 
+*
 
 *Which tasks from the previous iteration plan will you move to this current plan?*
-- **Web App designs**
-- **Backend CRUD operations to Frontend**
-- **Admin page navigation and design**
 - **Events pulled down into (iOS)app**
 - **Display featured events(iOS)**
 
@@ -23,12 +16,9 @@
 
 | Name       | Task                  | Verification   |
 |------------|-----------------------|----------------|
-|Anthony|1. Events pulled down into app |1.Demonstration of the functionality|
-||2. display featured events|2. Demonstration of functionality|
-|Darren|1. Implement Template of User Pages|1. A demonstration of the website running locally|
-||2. Basic Navigation for User Page|2. A demonstration of the website running locally|
-||3. Implement database events into admin view|3. A demonstration of the website running locally|
-|Sai|1. Check-in Using QR code|1. Screenshots of Codes of QR Code|
+|Anthony|1. Basic implementation of React Native |1. A demonstration of the website running locally on iOS|
+|Darren|1. Assist with React Native|1. A demonstration of the website running locally on iOS|
+||2. Correct authentication check-in bugs. |2. A demonstration of the website running locally|
+|Sai|1. Test check-in using QR code|1. Screenshots of Codes of QR Code|
 ||2. Ticket Generation|2. Screenshots of the Codes in VS Code |
-|Manikala|1. Creating, viewing ,deleting elements in event page.|1. Screenshot of pages|
-||2. Creating Navigation between pages.|2. Screenshot of vs code|
+|Manikala|1. Test Website.|1. Screenshot of pages & assignment|
