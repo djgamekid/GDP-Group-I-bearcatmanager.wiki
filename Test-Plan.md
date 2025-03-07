@@ -1,35 +1,76 @@
-Group assignment
+# Test Plan
 
-Submit a document that includes relevant content and the Wiki URL.
+## [Project Name]
 
-You are to write a test plan for your application.  While every project and every application will be different, you will be expected to conform to a minimal amount of information; you may put more in this document, but your test plan must contain at least the following 7 sections:
+## Last updated: [date]
 
-- Introduction
-1. Purpose of the document
-2. Summary of the goals of the test plan
-3. Any constraints
-- References; links to
-1. Functional requirements
-- Features to be tested
-1. Group functional requirements into related features (example: login, etc)
-- Features not to be tested
-1. List features that will not be tested
-2. Explain why each feature will not be tested
-- Approach:
-1. List required tools
-2.List methods (unit testing, black box testing, ui testing, etc)
-- Test Deliverables
-1. For each functional requirement that you will be testing
-2. How it will be tested
-- Test Cases 
-1. The test cases (general cases, error cases, edge cases) using [Testcase](https://nwmissouri.instructure.com/courses/65876/files/10073452?wrap=1) [Download Testcase](https://nwmissouri.instructure.com/courses/65876/files/10073452/download?download_frd=1)
-2. Pass/Fail Criteria (Unit tests: passing tests, other tests: ?)
-Keep this plan concise.  You may update this test plan as you learn more about your system.  Avoid long paragraphs and rambling sentences.
+----
 
-Test plan tutorial: https://www.testbytes.net/blog/how-to-create-a-test-plan/ Links to an external site.
+### Introduction
 
-Template
+Describe the purpose of this document, the summary of the goals of this plan, and any constraints you may be facing in the implementation of this test plan
 
-[https://github.com/neloe/gdpii_testplan_templateLinks to an external site.](https://github.com/neloe/gdpii_testplan_template)
+### References
 
-[Testcase](https://nwmissouri.instructure.com/courses/65876/files/10073452?wrap=1)
+Include here (at minimum) links to:
+
+* Project description/summary/charter
+* Functional Requirements Documentation
+
+### Features
+
+#### To be tested
+
+The data in this table is for a fictional project; replace it with stuff from yours! 
+For the feature description, think more at the level of a use case/user story.
+A functional requirement may be associated with more than one feature!
+Delete this paragraph after you have filled this table in
+
+| Feature description | List of functional requirements | 
+| ------------------- | ------------------------------- |
+| Login | FR 1.1, 1.2, 2.1, 3.2 |
+
+#### Not to be tested
+
+There should be very few (if anything) in this table.  
+This is reserved for things that cannot be tested for some reason. 
+When you have completed this table, delete this paragraph.
+
+| Feature description | List of functional requirements | Rationale |
+| ------------------- | ------------------------------- | --------- |
+| Color of object in rendered picture is correct | FR 6.8 | Cannot be automatically verified; requires user verification |
+
+### Approach
+
+#### Tools
+
+* List
+* your
+* tools
+* here (with links if necessary)
+
+#### Methods
+
+* Unit testing (which tools)
+* Other kinds of testing
+
+### Test Deliverables
+
+For this, you may group things by functional requirements or features; whichever is the most logical for you.
+You do not need to fill out who is responsible for each test at this time.  
+As you complete a test (either unit or not), include a link to the test file that 
+
+#### Login
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 1.1      | System authenticates correct credentials | Unit | | |
+| FR 1.1      | System authenticates correct credentials | UI (selenium) | | |
+| FR 1.2      | System rejects incorrect password | Unit | | |
+| FR 1.2      | UI feedback when  | UI (selenium) | | |
+
+#### Another feature
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| | | | | |
