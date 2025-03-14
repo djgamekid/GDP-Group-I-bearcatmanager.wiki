@@ -16,7 +16,7 @@ Include here (at minimum) links to:
 
 * Project description/summary/charter
 https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Project-Charter
-/n
+
 https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Data-Management-Plan-(Iteration-2)
 * Functional Requirements Documentation
 https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-2)
