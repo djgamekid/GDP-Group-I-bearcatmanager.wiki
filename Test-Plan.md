@@ -15,6 +15,8 @@ Describe the purpose of this document, the summary of the goals of this plan, an
 Include here (at minimum) links to:
 
 * Project description/summary/charter
+
+charter
 https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Project-Charter
 
 https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Data-Management-Plan-(Iteration-2)
