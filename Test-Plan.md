@@ -21,7 +21,9 @@ charter
 https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Project-Charter
 
 https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Data-Management-Plan-(Iteration-2)
+
 * Functional Requirements Documentation
+
 https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Functional-Requirements-List-(Iteration-2)
 
 ### Features
