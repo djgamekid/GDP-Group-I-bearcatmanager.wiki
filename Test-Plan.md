@@ -78,13 +78,17 @@ Constraints include dependencies on Firebase authentication and Firestore for da
 | FR 7 | New user creates an account using email | Unit | Manikala Chevitipalli | ✅ Pass |
 | FR 10 | System verifies authentication token validity | Integration | Darren Ross | ✅ Pass |
 
-### Event Management ✅ **(Pass)**
+### Event Management
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
 | FR 2 | Admin creates a new event with valid data | UI | Manikala Chevitipalli | ✅ Pass |
 | FR 4 | Admin deletes an event successfully | UI | Sai Achyuth Konda | ✅ Pass |
-| FR 5 | Admin updates an existing event's details | UI | Anthony Jack | ✅ Pass |
+| FR 5 | Admin updates an existing event's details | UI | Anthony Jack | ❌ **Fail** |
+
+#### ***Issue: Admin cannot upload a new event photo***
+**Description:** Admins are only able to change the explicit details of an event and not the image related.  
+**Resolution Plan:** Rework UI and functions to allow for image reupload during event edit.
 
 ### Ticketing System  
 
@@ -94,8 +98,8 @@ Constraints include dependencies on Firebase authentication and Firestore for da
 | FR 8 | System generates a QR code for the purchased ticket | Integration | Manikala Chevitipalli | ✅ Pass |
 | FR 9 | Admin scans QR code to check in an attendee | UI | Anthony Jack | ❌ **Fail** |
 
-#### **Issue: QR Code Check-in Failure**
-**Description:** The QR code scanner fails to validate certain tickets (authentication problem).
+#### ***Issue: QR Code Check-in Failure***
+**Description:** The QR code scanner fails to validate certain tickets (authentication problem).  
 **Resolution Plan:** Investigate potential encoding issues with QR codes and backend calls to Firebase.  
 
 ### Event Search and Dashboard ✅ **(Pass)**
@@ -111,7 +115,7 @@ Constraints include dependencies on Firebase authentication and Firestore for da
 | ----------- | --------------------- | --------- | ------------------ | --------- |
 | FR 12 | User receives a confirmation email after ticket purchase | Integration | Manikala Chevitipalli | ❌ **Fail** |
 
-#### **Issue: Email Notification Failure**
+#### ***Issue: Email Notification Failure***
 **Description:** Confirmation emails are not being sent after ticket purchases.  
 **Resolution Plan:** Verify Firebase email configurations and debug email-sending service.  
 
