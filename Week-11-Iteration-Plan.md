@@ -7,7 +7,8 @@
 - **We will be moving from React Native to a Progressive Web Application**
 
 *Which tasks from the previous iteration plan will you move to this current plan?*
-- **N/A**
+- **Test check-in using QR code**
+- **Test Website**
 
 
 *An assignment of tasks to each group member with a concrete plan for demonstrating that every task has been completed:*
