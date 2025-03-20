@@ -2,7 +2,7 @@
 
 ## *Bearcat Event Manager*
 
-## Last updated: 03/07/2025
+## Last updated: 03/20/2025
 
 ----
 
@@ -69,40 +69,50 @@ Constraints include dependencies on Firebase authentication and Firestore for da
 
 ## Test Deliverables
 
-### User Authentication
+### User Authentication ✅ **(Pass)**
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 6 | User enters valid credentials and logs in successfully | Unit | Anthony Jack | |
-| FR 6 | User enters incorrect credentials and is denied access | Unit | Sai Achyuth Konda | |
-| FR 7 | New user creates an account using email | Unit | Manikala Chevitipalli | |
-| FR 10 | System verifies authentication token validity | Integration | Darren Ross | |
+| FR 6 | User enters valid credentials and logs in successfully | Unit | Anthony Jack | ✅ Pass |
+| FR 6 | User enters incorrect credentials and is denied access | Unit | Sai Achyuth Konda | ✅ Pass |
+| FR 7 | New user creates an account using email | Unit | Manikala Chevitipalli | ✅ Pass |
+| FR 10 | System verifies authentication token validity | Integration | Darren Ross | ✅ Pass |
 
-### Event Management
-
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-| ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 2 | Admin creates a new event with valid data | UI | Manikala Chevitipalli | |
-| FR 4 | Admin deletes an event successfully | UI | Sai Achyuth Konda | |
-| FR 5 | Admin updates an existing event's details | UI | Anthony Jack | |
-
-### Ticketing System
+### Event Management ✅ **(Pass)**
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 1 | User purchases a ticket for an event | UI | Darren Ross | |
-| FR 8 | System generates a QR code for the purchased ticket | Integration | Manikala Chevitipalli | |
-| FR 9 | Admin scans QR code to check in an attendee | UI | Anthony Jack | |
+| FR 2 | Admin creates a new event with valid data | UI | Manikala Chevitipalli | ✅ Pass |
+| FR 4 | Admin deletes an event successfully | UI | Sai Achyuth Konda | ✅ Pass |
+| FR 5 | Admin updates an existing event's details | UI | Anthony Jack | ✅ Pass |
 
-### Event Search and Dashboard
-
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-| ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 3 | User searches for an event by name | UI | Sai Achyuth Konda | |
-| FR 11 | Dashboard displays upcoming events | UI | Darren Ross | |
-
-### Email Notifications
+### Ticketing System  
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 12 | User receives a confirmation email after ticket purchase | Integration | Manikala Chevitipalli | |
+| FR 1 | User purchases a ticket for an event | UI | Darren Ross | ✅ Pass |
+| FR 8 | System generates a QR code for the purchased ticket | Integration | Manikala Chevitipalli | ✅ Pass |
+| FR 9 | Admin scans QR code to check in an attendee | UI | Anthony Jack | ❌ **Fail** |
+
+#### **Issue: QR Code Check-in Failure**
+**Description:** The QR code scanner fails to validate certain tickets (authentication problem).
+**Resolution Plan:** Investigate potential encoding issues with QR codes and backend calls to Firebase.  
+
+### Event Search and Dashboard ✅ **(Pass)**
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 3 | User searches for an event by name | UI | Sai Achyuth Konda | ✅ Pass |
+| FR 11 | Dashboard displays upcoming events | UI | Darren Ross | ✅ Pass |
+
+### Email Notifications  
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 12 | User receives a confirmation email after ticket purchase | Integration | Manikala Chevitipalli | ❌ **Fail** |
+
+#### **Issue: Email Notification Failure**
+**Description:** Confirmation emails are not being sent after ticket purchases.  
+**Resolution Plan:** Verify Firebase email configurations and debug email-sending service.  
+
+
