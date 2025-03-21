@@ -62,12 +62,16 @@ This guide explains how to install, use, and troubleshoot the application.
 1. Click on **Sign Up** on the homepage.  
 2. Enter your **name, email, and password**.  
 3. Click **Create Account**.  
-4. Check your email for a confirmation link.  
+4. Check your email for a confirmation link.
+<img width="1440" alt="Screenshot 2025-03-21 at 10 12 49 AM" src="https://github.com/user-attachments/assets/d1fc167f-9909-4324-86a1-1c819db4cd6c" />
+
+  
 
 ### Logging In  
 1. Click **Login** on the homepage.  
 2. Enter your **email** and **password**.  
 3. Click **Sign In**.  
+![image](https://github.com/user-attachments/assets/170c9c4c-3402-4b45-9a25-f9c70dea9f67)
 
 ---
 
@@ -75,6 +79,8 @@ This guide explains how to install, use, and troubleshoot the application.
 1. Type an event name or date into the **Search Bar**.  
 2. Click **Search**.  
 3. Browse through the results.  
+![image](https://github.com/user-attachments/assets/710a41d8-fa09-46ba-9a3d-73576f9c24c4)
+
 
 ### Buying a Ticket  
 1. Click on an event to open its details.  
@@ -82,11 +88,14 @@ This guide explains how to install, use, and troubleshoot the application.
 3. Select the number of tickets.  
 4. Click **Checkout** and confirm payment (if applicable).  
 5. Your ticket will appear in **My Tickets**.  
+![image](https://github.com/user-attachments/assets/55a68d39-82d0-44e0-95cc-7aa33edcf245)
+
 
 ### Viewing and Managing Tickets  
 1. Click **My Tickets** in the navigation bar.  
 2. View all your purchased tickets.  
 3. Click on a ticket to see the **QR code** for check-in.  
+![image](https://github.com/user-attachments/assets/3b7ef372-5edc-46e0-8647-f2253fe82669)
 
 ### Checking in with a QR Code  
 1. Go to the event entry gate.  
@@ -102,22 +111,26 @@ This guide explains how to install, use, and troubleshoot the application.
 2. Click **Create Event**.  
 3. Fill in event details (title, date, location, price, etc.).  
 4. Click **Save Event**.  
+![image](https://github.com/user-attachments/assets/2da5cbba-0e58-4783-a524-d948da4cb0e2)
 
 ### Editing an Event  
 1. Go to the **Admin Dashboard**.  
 2. Click **Edit** next to an event.  
 3. Update the necessary details.  
 4. Click **Save Changes**.  
+![image](https://github.com/user-attachments/assets/60e9ec2a-3cea-46be-82d7-379e9cff5af5)
 
 ### Deleting an Event  
 1. Go to the **Admin Dashboard**.  
 2. Click **Delete** next to an event.  
 3. Confirm the deletion.  
+![image](https://github.com/user-attachments/assets/03c7fb4e-c6d5-4bdf-91b7-ea5ad80c0208)
 
 ### Checking Attendees In  
 1. Go to **Check-in Manager**.  
 2. Scan the attendee’s **QR code** using your device’s camera.  
 3. The system will verify the ticket and mark the attendee as **Checked In**.  
+![image](https://github.com/user-attachments/assets/66ab5104-e4ec-4dfc-add5-57f41cd749de)
 
 ---
 
