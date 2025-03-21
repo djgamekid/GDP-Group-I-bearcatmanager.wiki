@@ -20,6 +20,6 @@
 ||2. Find and solve bugs |2. A display of the error code and the solution code|
 |Darren|1. Assist with React responsive design|1. A demonstration of the website running locally in Mobile widths|
 ||2. Correct authentication check-in bugs. |2. A demonstration of the website running locally|
-|Sai|1. Test check-in using QR code|1. Screenshots of Codes of QR Code|
+|Sai|1. Test check-in using QR code|1. Screenshots of Codes of QR Code after Testing|
 ||2. Ticket Generation|2. Screenshots of the Codes in VS Code |
 |Manikala|1. Test Website.|1. Screenshot of pages & assignment|
