@@ -32,11 +32,10 @@ Ensure you have the following installed on your system:
 
 - **Node.js (v16 or later)** - [Download Here](https://nodejs.org/)
 - **Git** - [Download Here](https://git-scm.com/)
-- **Firebase CLI** - [Installation Guide](https://firebase.google.com/docs/cli) <br>
-(note you can use npm to instal git and firebase CLI if you are more experienced)
+- **Firebase CLI** - [Installation Guide](https://firebase.google.com/docs/cli)
 
 ### Cloning the Repository
-```sh
+```
 # Open a terminal and navigate to your desired project directory
 git clone https://github.com/djgamekid/bearcat-event-manger
 cd bearcat-event-manager
