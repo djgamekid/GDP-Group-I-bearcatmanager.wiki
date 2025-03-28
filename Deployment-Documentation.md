@@ -1,26 +1,33 @@
 
-# Deployment Documentation for Bearcat Event Manager
-
-## 🚀 Tools/Services Used
-
-- **[Vite + React](https://vitejs.dev/)**: Frontend framework
-- **[Firebase](https://firebase.google.com/)**: Backend services (Firestore, Authentication, Storage)
-- **[Render](https://render.com/)**: Deployment platform
-- **[VS Code](https://code.visualstudio.com/)**: Development environment
-- **[Node.js](https://nodejs.org/)**: Runtime environment
-- **[Express](https://expressjs.com/)**: Lightweight server for production build
+# **Deployment Documentation for Event Manager App**
 
 ---
 
-## ⚙️ Directions to Set Up Development Environment
+## 🛠️ **Tools/Services Used**
 
-### 1. **Prerequisites**
-Ensure you have the following installed:
-- **[Node.js (LTS)](https://nodejs.org/)** — Runtime environment
-- **[VS Code](https://code.visualstudio.com/)** — Development environment
-- **[Firebase CLI](https://firebase.google.com/docs/cli)** — For local testing
+| **Tool/Service**     | **Purpose**                                           | **Link**                                   |
+|-----------------------|-------------------------------------------------------|---------------------------------------------|
+| **Vite + React**      | Frontend Framework                                    | [vitejs.dev](https://vitejs.dev/)           |
+| **Firebase**          | Backend Services (Firestore, Auth, Storage)           | [firebase.google.com](https://firebase.google.com/) |
+| **Render**            | Deployment Platform                                   | [render.com](https://render.com/)           |
+| **VS Code**           | Development Environment                               | [code.visualstudio.com](https://code.visualstudio.com/) |
+| **Node.js**           | Runtime Environment                                   | [nodejs.org](https://nodejs.org/)           |
+| **Express**           | Lightweight Server for Production Build               | [expressjs.com](https://expressjs.com/)     |
 
-### 2. **Clone the Repository**
+---
+
+## **Setting Up the Development Environment**
+
+### **1. Prerequisites**
+Make sure you have the following installed:
+
+- **[Node.js (LTS)](https://nodejs.org/)** — Runtime environment  
+- **[VS Code](https://code.visualstudio.com/)** — Development IDE  
+- **[Firebase CLI](https://firebase.google.com/docs/cli)** — For local testing  
+
+---
+
+### **2. Clone the Repository**
 ```bash
 git clone https://github.com/your-repo/bearcat-event-manager.git
 cd bearcat-event-manager
@@ -56,7 +63,7 @@ VITE_FIREBASE_APP_ID=your_app_id
 
 ---
 
-## 🛠️ Directions to Run the Code for Testing
+## Directions to Run the Code for Testing
 
 ### 1. **Run in Development Mode**
 
@@ -88,7 +95,7 @@ npm run start
 
 ---
 
-## ✅ Deployment on Render
+## Deployment on Render
 
 ### 1. **Set Up Render Service**
 
