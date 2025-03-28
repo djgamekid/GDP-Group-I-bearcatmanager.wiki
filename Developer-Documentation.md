@@ -76,7 +76,7 @@ This will start the application at http://localhost:5173/ (default Vite port).
 
 ## Running Tests
 
-###Prerequisites for Testing
+### Prerequisites for Testing
 
 Before running the tests, ensure you have the following tools installed:
 - Jest - Unit testing framework for JavaScript/React
