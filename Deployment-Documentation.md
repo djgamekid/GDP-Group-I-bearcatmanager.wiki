@@ -125,3 +125,11 @@ npm run start
 - **Port Errors**: Ensure the server binds to **0.0.0.0** and uses **process.env.PORT**.
 - **Missing Files**: Verify the `dist` folder exists before deploying.
 - **Firebase Issues**: Ensure all Firebase variables are correct in both `.env` and Render.
+
+---
+
+## 📬 **Need Help?**
+- Check **[Render Docs](https://render.com/docs)** for deployment issues.  
+- Review **[Firebase Docs](https://firebase.google.com/docs)** for backend issues.  
+- Reach out to the team via **GitHub Issues** if you're stuck.
+
