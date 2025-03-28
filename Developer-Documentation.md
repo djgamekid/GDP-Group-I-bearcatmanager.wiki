@@ -32,7 +32,8 @@ Ensure you have the following installed on your system:
 
 - **Node.js (v16 or later)** - [Download Here](https://nodejs.org/)
 - **Git** - [Download Here](https://git-scm.com/)
-- **Firebase CLI** - [Installation Guide](https://firebase.google.com/docs/cli)
+- **Firebase CLI** - [Installation Guide](https://firebase.google.com/docs/cli) <br>
+(note you can use npm to instal git and firebase CLI if you are more experienced)
 
 ### Cloning the Repository
 ```sh
