@@ -38,7 +38,7 @@ Ensure you have the following installed on your system:
 ### Cloning the Repository
 ```sh
 # Open a terminal and navigate to your desired project directory
-git clone [Repository URL]
+git clone [Repository URL](https://github.com/djgamekid/bearcat-event-manger)
 cd bearcat-event-manager 
 ```
 
