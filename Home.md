@@ -41,3 +41,4 @@ This is the official wiki for the **Bearcat Manager** project. This documentatio
 - **[Client Meeting II](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Client-Meeting-II-(1-27-25))**
 - **[Test Plan](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Test-Plan)**
 - **[User Documentation](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/User-Documentation)**
+- **[Developer Documentation](https://github.com/djgamekid/GDP-Group-I-bearcatmanager/wiki/Developer-Documentation)
