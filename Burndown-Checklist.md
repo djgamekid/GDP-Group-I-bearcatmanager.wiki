@@ -1,6 +1,6 @@
 # Functional Requirements Test Summary
 
-## Link to simulated automated tests - [GitHub Actions](https://github.com/djgamekid/bearcat-event-manager/actions/new)
+## Link to Simulated Automated Tests - [GitHub Actions](https://github.com/djgamekid/bearcat-event-manager/actions/new)
 
 ## ✅ Completed (Completely tested and working) 
 
